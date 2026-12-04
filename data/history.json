@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:38:21.315174Z",
+  "generated_at": "2026-12-04T11:07:48.289238Z",
   "schema_version": 1,
   "snapshots": [
     {
@@ -45896,7 +45896,7 @@
           "configured_full_name": "Comfy-Org/ComfyUI",
           "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
           "display_name": "ComfyUI",
-          "forks": 17926,
+          "forks": 17935,
           "full_name": "Comfy-Org/ComfyUI",
           "issues": [
             {
@@ -45920,8 +45920,8 @@
           ],
           "language": "Python",
           "license_name": "GPL-3.0",
-          "open_issues": 5703,
-          "pushed_at": "2026-12-03T21:32:02Z",
+          "open_issues": 5714,
+          "pushed_at": "2026-12-04T10:43:23Z",
           "reason": "节点式生成式图像工作流",
           "release": {
             "name": "v0.47.0",
@@ -45932,7 +45932,7 @@
           "source_url": "https://github.com/Comfy-Org/ComfyUI",
           "stale": false,
           "stale_reason": null,
-          "stars": 149812
+          "stars": 149892
         },
         "browser-use/browser-use": {
           "api_url": "https://api.github.com/repos/browser-use/browser-use",
@@ -45940,7 +45940,7 @@
           "configured_full_name": "browser-use/browser-use",
           "description": "Browser Use: open source browser agent infrastructure",
           "display_name": "browser-use",
-          "forks": 13734,
+          "forks": 13742,
           "full_name": "browser-use/browser-use",
           "issues": [
             {
@@ -45964,8 +45964,8 @@
           ],
           "language": "Python",
           "license_name": "MIT",
-          "open_issues": 592,
-          "pushed_at": "2026-12-03T03:44:48Z",
+          "open_issues": 590,
+          "pushed_at": "2026-12-04T10:44:49Z",
           "reason": "浏览器自动化智能体工具",
           "release": {
             "name": "1.0.11",
@@ -45976,7 +45976,7 @@
           "source_url": "https://github.com/browser-use/browser-use",
           "stale": false,
           "stale_reason": null,
-          "stars": 122694
+          "stars": 122722
         },
         "ggml-org/llama.cpp": {
           "api_url": "https://api.github.com/repos/ggml-org/llama.cpp",
@@ -45984,7 +45984,7 @@
           "configured_full_name": "ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
           "display_name": "llama.cpp",
-          "forks": 26470,
+          "forks": 26504,
           "full_name": "ggml-org/llama.cpp",
           "issues": [
             {
@@ -46008,19 +46008,19 @@
           ],
           "language": "C++",
           "license_name": "MIT",
-          "open_issues": 2762,
-          "pushed_at": "2026-12-03T20:41:26Z",
+          "open_issues": 2786,
+          "pushed_at": "2026-12-04T11:04:24Z",
           "reason": "本地与边缘设备上的轻量模型推理",
           "release": {
-            "name": "v1.1.0",
-            "published_at": "2026-11-26T09:16:47Z",
-            "tag_name": "v1.1.0",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
+            "name": "v1.1.1",
+            "published_at": "2026-12-04T08:21:49Z",
+            "tag_name": "v1.1.1",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
           },
           "source_url": "https://github.com/ggml-org/llama.cpp",
           "stale": false,
           "stale_reason": null,
-          "stars": 137158
+          "stars": 137231
         },
         "huggingface/smolagents": {
           "api_url": "https://api.github.com/repos/huggingface/smolagents",
@@ -46052,8 +46052,8 @@
           ],
           "language": "Python",
           "license_name": "Apache-2.0",
-          "open_issues": 635,
-          "pushed_at": "2026-12-02T10:39:11Z",
+          "open_issues": 637,
+          "pushed_at": "2026-12-04T09:21:04Z",
           "reason": "轻量代码型智能体库",
           "release": {
             "name": "v1.26.0",
@@ -46064,7 +46064,7 @@
           "source_url": "https://github.com/huggingface/smolagents",
           "stale": false,
           "stale_reason": null,
-          "stars": 30656
+          "stars": 30661
         },
         "huggingface/transformers": {
           "api_url": "https://api.github.com/repos/huggingface/transformers",
@@ -46072,7 +46072,7 @@
           "configured_full_name": "huggingface/transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
           "display_name": "Transformers",
-          "forks": 35381,
+          "forks": 35390,
           "full_name": "huggingface/transformers",
           "issues": [
             {
@@ -46096,19 +46096,19 @@
           ],
           "language": "Python",
           "license_name": "Apache-2.0",
-          "open_issues": 1236,
-          "pushed_at": "2026-12-03T21:00:58Z",
+          "open_issues": 1255,
+          "pushed_at": "2026-12-04T11:04:48Z",
           "reason": "主流多模态模型定义与推理生态",
           "release": {
-            "name": "Patch release v5.25.1",
-            "published_at": "2026-12-02T17:30:34Z",
-            "tag_name": "v5.25.1",
-            "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1"
+            "name": "Release v5.26.0",
+            "published_at": "2026-12-04T02:09:29Z",
+            "tag_name": "v5.26.0",
+            "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
           },
           "source_url": "https://github.com/huggingface/transformers",
           "stale": false,
           "stale_reason": null,
-          "stars": 169585
+          "stars": 169619
         },
         "langchain-ai/langchain": {
           "api_url": "https://api.github.com/repos/langchain-ai/langchain",
@@ -46116,7 +46116,7 @@
           "configured_full_name": "langchain-ai/langchain",
           "description": "The agent engineering platform.",
           "display_name": "LangChain",
-          "forks": 25229,
+          "forks": 25231,
           "full_name": "langchain-ai/langchain",
           "issues": [
             {
@@ -46140,8 +46140,8 @@
           ],
           "language": "Python",
           "license_name": "MIT",
-          "open_issues": 810,
-          "pushed_at": "2026-12-03T21:20:17Z",
+          "open_issues": 813,
+          "pushed_at": "2026-12-04T08:32:53Z",
           "reason": "智能体与大模型应用编排平台",
           "release": {
             "name": "langchain-core==1.9.0",
@@ -46152,7 +46152,7 @@
           "source_url": "https://github.com/langchain-ai/langchain",
           "stale": false,
           "stale_reason": null,
-          "stars": 150355
+          "stars": 150379
         },
         "langgenius/dify": {
           "api_url": "https://api.github.com/repos/langgenius/dify",
@@ -46160,11 +46160,11 @@
           "configured_full_name": "langgenius/dify",
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
           "display_name": "Dify",
-          "forks": 25649,
+          "forks": 25650,
           "full_name": "langgenius/dify",
           "issues": [
             {
-              "comments": 23,
+              "comments": 24,
               "number": 45584,
               "title": "[Chore/Refactor] use sqlalchemy engine",
               "url": "https://github.com/langgenius/dify/issues/45584"
@@ -46184,8 +46184,8 @@
           ],
           "language": "Python",
           "license_name": "NOASSERTION",
-          "open_issues": 1360,
-          "pushed_at": "2026-12-03T17:41:56Z",
+          "open_issues": 1361,
+          "pushed_at": "2026-12-04T10:51:29Z",
           "reason": "可视化智能体工作流与 RAG 平台",
           "release": {
             "name": "v1.20.0",
@@ -46196,7 +46196,7 @@
           "source_url": "https://github.com/langgenius/dify",
           "stale": false,
           "stale_reason": null,
-          "stars": 162374
+          "stars": 162408
         },
         "lobehub/lobehub": {
           "api_url": "https://api.github.com/repos/lobehub/lobehub",
@@ -46228,8 +46228,8 @@
           ],
           "language": "TypeScript",
           "license_name": "NOASSERTION",
-          "open_issues": 1385,
-          "pushed_at": "2026-12-03T18:16:58Z",
+          "open_issues": 1379,
+          "pushed_at": "2026-12-04T11:06:51Z",
           "reason": "智能体组织、运行与交互平台",
           "release": {
             "name": "🚀 Release v2.3.7",
@@ -46240,7 +46240,7 @@
           "source_url": "https://github.com/lobehub/lobehub",
           "stale": false,
           "stale_reason": null,
-          "stars": 86411
+          "stars": 86427
         },
         "microsoft/autogen": {
           "api_url": "https://api.github.com/repos/microsoft/autogen",
@@ -46272,7 +46272,7 @@
           ],
           "language": "Python",
           "license_name": "CC-BY-4.0",
-          "open_issues": 1180,
+          "open_issues": 1178,
           "pushed_at": "2026-11-12T10:19:36Z",
           "reason": "多智能体应用编程框架",
           "release": {
@@ -46284,7 +46284,7 @@
           "source_url": "https://github.com/microsoft/autogen",
           "stale": false,
           "stale_reason": null,
-          "stars": 61970
+          "stars": 61966
         },
         "ollama/ollama": {
           "api_url": "https://api.github.com/repos/ollama/ollama",
@@ -46292,7 +46292,7 @@
           "configured_full_name": "ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
           "display_name": "Ollama",
-          "forks": 19370,
+          "forks": 19381,
           "full_name": "ollama/ollama",
           "issues": [
             {
@@ -46316,19 +46316,19 @@
           ],
           "language": "Go",
           "license_name": "MIT",
-          "open_issues": 4929,
-          "pushed_at": "2026-12-03T21:34:11Z",
+          "open_issues": 4940,
+          "pushed_at": "2026-12-04T09:48:48Z",
           "reason": "本地运行开放模型的常用工具",
           "release": {
-            "name": "v0.40.19",
-            "published_at": "2026-11-26T17:52:02Z",
-            "tag_name": "v0.40.19",
-            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
+            "name": "v0.40.21",
+            "published_at": "2026-12-04T03:20:31Z",
+            "tag_name": "v0.40.21",
+            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
           },
           "source_url": "https://github.com/ollama/ollama",
           "stale": false,
           "stale_reason": null,
-          "stars": 189012
+          "stars": 189074
         },
         "open-webui/open-webui": {
           "api_url": "https://api.github.com/repos/open-webui/open-webui",
@@ -46336,7 +46336,7 @@
           "configured_full_name": "open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
           "display_name": "Open WebUI",
-          "forks": 23236,
+          "forks": 23241,
           "full_name": "open-webui/open-webui",
           "issues": [
             {
@@ -46360,8 +46360,8 @@
           ],
           "language": "Svelte",
           "license_name": "NOASSERTION",
-          "open_issues": 245,
-          "pushed_at": "2026-12-03T20:50:46Z",
+          "open_issues": 246,
+          "pushed_at": "2026-12-04T04:26:54Z",
           "reason": "可自托管的通用 AI 交互界面",
           "release": {
             "name": "v0.13.5",
@@ -46372,7 +46372,7 @@
           "source_url": "https://github.com/open-webui/open-webui",
           "stale": false,
           "stale_reason": null,
-          "stars": 160160
+          "stars": 160206
         },
         "pytorch/pytorch": {
           "api_url": "https://api.github.com/repos/pytorch/pytorch",
@@ -46380,7 +46380,7 @@
           "configured_full_name": "pytorch/pytorch",
           "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
           "display_name": "PyTorch",
-          "forks": 30681,
+          "forks": 30685,
           "full_name": "pytorch/pytorch",
           "issues": [
             {
@@ -46404,8 +46404,8 @@
           ],
           "language": "Python",
           "license_name": "NOASSERTION",
-          "open_issues": 18979,
-          "pushed_at": "2026-12-03T21:34:34Z",
+          "open_issues": 18999,
+          "pushed_at": "2026-12-04T10:54:26Z",
           "reason": "广泛使用的深度学习框架",
           "release": {
             "name": "PyTorch 2.15.0 Release",
@@ -46416,7 +46416,7 @@
           "source_url": "https://github.com/pytorch/pytorch",
           "stale": false,
           "stale_reason": null,
-          "stars": 105937
+          "stars": 105974
         },
         "run-llama/llama_index": {
           "api_url": "https://api.github.com/repos/run-llama/llama_index",
@@ -46424,7 +46424,7 @@
           "configured_full_name": "run-llama/llama_index",
           "description": "LlamaIndex is the document processing platform for AI",
           "display_name": "LlamaIndex",
-          "forks": 8713,
+          "forks": 8716,
           "full_name": "run-llama/llama_index",
           "issues": [
             {
@@ -46448,7 +46448,7 @@
           ],
           "language": "Python",
           "license_name": "MIT",
-          "open_issues": 1671,
+          "open_issues": 1676,
           "pushed_at": "2026-12-03T02:05:34Z",
           "reason": "面向数据与文档的大模型应用框架",
           "release": {
@@ -46460,7 +46460,7 @@
           "source_url": "https://github.com/run-llama/llama_index",
           "stale": false,
           "stale_reason": null,
-          "stars": 53127
+          "stars": 53137
         },
         "tensorflow/tensorflow": {
           "api_url": "https://api.github.com/repos/tensorflow/tensorflow",
@@ -46468,7 +46468,7 @@
           "configured_full_name": "tensorflow/tensorflow",
           "description": "An Open Source Machine Learning Framework for Everyone",
           "display_name": "TensorFlow",
-          "forks": 77311,
+          "forks": 77310,
           "full_name": "tensorflow/tensorflow",
           "issues": [
             {
@@ -46492,8 +46492,8 @@
           ],
           "language": "C++",
           "license_name": "Apache-2.0",
-          "open_issues": 3460,
-          "pushed_at": "2026-12-03T21:12:26Z",
+          "open_issues": 3455,
+          "pushed_at": "2026-12-04T11:02:02Z",
           "reason": "成熟的机器学习与部署框架",
           "release": {
             "name": "TensorFlow 2.22.0",
@@ -46504,7 +46504,7 @@
           "source_url": "https://github.com/tensorflow/tensorflow",
           "stale": false,
           "stale_reason": null,
-          "stars": 201655
+          "stars": 201684
         },
         "vllm-project/vllm": {
           "api_url": "https://api.github.com/repos/vllm-project/vllm",
@@ -46512,7 +46512,7 @@
           "configured_full_name": "vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
           "display_name": "vLLM",
-          "forks": 25688,
+          "forks": 25712,
           "full_name": "vllm-project/vllm",
           "issues": [
             {
@@ -46522,7 +46522,7 @@
               "url": "https://github.com/vllm-project/vllm/issues/50576"
             },
             {
-              "comments": 109,
+              "comments": 110,
               "number": 27433,
               "title": "[Feature]: Batch Invariant Feature and Performance Optimization",
               "url": "https://github.com/vllm-project/vllm/issues/27433"
@@ -46537,7 +46537,7 @@
           "language": "Python",
           "license_name": "Apache-2.0",
           "open_issues": 11779,
-          "pushed_at": "2026-12-03T21:36:22Z",
+          "pushed_at": "2026-12-04T10:26:44Z",
           "reason": "高吞吐大模型推理与服务",
           "release": {
             "name": "v0.34.0",
@@ -46548,7 +46548,7 @@
           "source_url": "https://github.com/vllm-project/vllm",
           "stale": false,
           "stale_reason": null,
-          "stars": 98135
+          "stars": 98187
         }
       }
     }
