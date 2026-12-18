@@ -6,71 +6,17 @@
     "stale": 0,
     "succeeded": 15
   },
-  "generated_at": "2026-12-17T02:35:40.198115Z",
-  "latest_date": "2026-12-17",
+  "generated_at": "2026-12-18T01:34:54.882168Z",
+  "latest_date": "2026-12-18",
   "notice": "热度反映关注与活跃变化，不代表项目质量",
   "repositories": [
-    {
-      "api_url": "https://api.github.com/repos/ggml-org/llama.cpp",
-      "category": "推理引擎",
-      "configured_full_name": "ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "display_name": "llama.cpp",
-      "forks": 27304,
-      "full_name": "ggml-org/llama.cpp",
-      "issues": [
-        {
-          "comments": 83,
-          "number": 10528,
-          "title": "Misc. bug: Inconsistent Vulkan segfault",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/10528"
-        },
-        {
-          "comments": 68,
-          "number": 14909,
-          "title": "Feature Request: Implement missing ops from backends",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/14909"
-        },
-        {
-          "comments": 58,
-          "number": 10982,
-          "title": "Research: Performance differences between Metal (macOS) and Vulkan (Linux)",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/10982"
-        }
-      ],
-      "language": "C++",
-      "license_name": "MIT",
-      "open_issues": 3163,
-      "pushed_at": "2026-12-17T02:24:02Z",
-      "reason": "本地与边缘设备上的轻量模型推理",
-      "release": {
-        "name": "v1.2.0",
-        "published_at": "2026-12-16T10:52:54Z",
-        "tag_name": "v1.2.0",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
-      },
-      "source_url": "https://github.com/ggml-org/llama.cpp",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 4237,
-      "star_delta_7d": 924,
-      "stars": 139451,
-      "trend_score": 87.1,
-      "use_cases": [
-        "在电脑上离线运行聊天模型或本地知识库",
-        "把量化模型集成到桌面端、移动端或嵌入式应用",
-        "比较不同量化方式对速度、内存和效果的影响"
-      ],
-      "what_it_is": "一个使用 C/C++ 实现的大模型推理项目，重点支持量化模型以及在个人电脑和边缘设备上运行。",
-      "why_use_it": "它让没有专业服务器的用户也能尝试本地模型，并适合重视离线使用、隐私或低依赖部署的场景。"
-    },
     {
       "api_url": "https://api.github.com/repos/Comfy-Org/ComfyUI",
       "category": "AI 应用",
       "configured_full_name": "Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "display_name": "ComfyUI",
-      "forks": 18245,
+      "forks": 18267,
       "full_name": "Comfy-Org/ComfyUI",
       "issues": [
         {
@@ -94,8 +40,8 @@
       ],
       "language": "Python",
       "license_name": "GPL-3.0",
-      "open_issues": 5888,
-      "pushed_at": "2026-12-17T02:24:32Z",
+      "open_issues": 5901,
+      "pushed_at": "2026-12-18T01:33:49Z",
       "reason": "节点式生成式图像工作流",
       "release": {
         "name": "v0.49.0",
@@ -106,10 +52,10 @@
       "source_url": "https://github.com/Comfy-Org/ComfyUI",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 4599,
-      "star_delta_7d": 898,
-      "stars": 151637,
-      "trend_score": 87.1,
+      "star_delta_30d": 4565,
+      "star_delta_7d": 915,
+      "stars": 151782,
+      "trend_score": 92.9,
       "use_cases": [
         "设计并保存可重复运行的文生图、图生图流程",
         "组合 LoRA、ControlNet 和各种后处理节点进行创作",
@@ -124,7 +70,7 @@
       "configured_full_name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "display_name": "Ollama",
-      "forks": 19651,
+      "forks": 19680,
       "full_name": "ollama/ollama",
       "issues": [
         {
@@ -148,8 +94,8 @@
       ],
       "language": "Go",
       "license_name": "MIT",
-      "open_issues": 5216,
-      "pushed_at": "2026-12-17T02:25:03Z",
+      "open_issues": 5230,
+      "pushed_at": "2026-12-18T01:26:59Z",
       "reason": "本地运行开放模型的常用工具",
       "release": {
         "name": "v0.40.23",
@@ -160,10 +106,10 @@
       "source_url": "https://github.com/ollama/ollama",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 3289,
-      "star_delta_7d": 593,
-      "stars": 190403,
-      "trend_score": 82.9,
+      "star_delta_30d": 3244,
+      "star_delta_7d": 612,
+      "stars": 190533,
+      "trend_score": 78.6,
       "use_cases": [
         "在电脑上快速试用不同的开源聊天或嵌入模型",
         "为本地开发的聊天、RAG 和智能体应用提供模型后端",
@@ -173,58 +119,58 @@
       "why_use_it": "它把模型文件、运行参数和服务接口封装起来，降低本地大模型的上手门槛，适合学习、隐私敏感和无需联网的开发环境。"
     },
     {
-      "api_url": "https://api.github.com/repos/langgenius/dify",
-      "category": "AI 应用",
-      "configured_full_name": "langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "display_name": "Dify",
-      "forks": 25858,
-      "full_name": "langgenius/dify",
+      "api_url": "https://api.github.com/repos/ggml-org/llama.cpp",
+      "category": "推理引擎",
+      "configured_full_name": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "display_name": "llama.cpp",
+      "forks": 27348,
+      "full_name": "ggml-org/llama.cpp",
       "issues": [
         {
-          "comments": 30,
-          "number": 45584,
-          "title": "[Chore/Refactor] use sqlalchemy engine",
-          "url": "https://github.com/langgenius/dify/issues/45584"
+          "comments": 83,
+          "number": 10528,
+          "title": "Misc. bug: Inconsistent Vulkan segfault",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/10528"
         },
         {
-          "comments": 25,
-          "number": 33092,
-          "title": "[Refactor/Chore] replace json.load by pydantic",
-          "url": "https://github.com/langgenius/dify/issues/33092"
+          "comments": 68,
+          "number": 14909,
+          "title": "Feature Request: Implement missing ops from backends",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/14909"
         },
         {
-          "comments": 24,
-          "number": 47479,
-          "title": "remove usage of `__new__` in code",
-          "url": "https://github.com/langgenius/dify/issues/47479"
+          "comments": 58,
+          "number": 10982,
+          "title": "Research: Performance differences between Metal (macOS) and Vulkan (Linux)",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/10982"
         }
       ],
-      "language": "Python",
-      "license_name": "NOASSERTION",
-      "open_issues": 1577,
-      "pushed_at": "2026-12-17T02:33:31Z",
-      "reason": "可视化智能体工作流与 RAG 平台",
+      "language": "C++",
+      "license_name": "MIT",
+      "open_issues": 3197,
+      "pushed_at": "2026-12-18T01:15:13Z",
+      "reason": "本地与边缘设备上的轻量模型推理",
       "release": {
-        "name": "v1.21.0",
-        "published_at": "2026-12-11T07:49:12Z",
-        "tag_name": "1.21.0",
-        "url": "https://github.com/langgenius/dify/releases/tag/1.21.0"
+        "name": "v1.2.0",
+        "published_at": "2026-12-16T10:52:54Z",
+        "tag_name": "v1.2.0",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
       },
-      "source_url": "https://github.com/langgenius/dify",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1956,
-      "star_delta_7d": 407,
-      "stars": 163179,
-      "trend_score": 62.9,
+      "star_delta_30d": 4229,
+      "star_delta_7d": 866,
+      "stars": 139612,
+      "trend_score": 78.6,
       "use_cases": [
-        "制作客服、知识库问答和内部业务助手",
-        "用可视化节点编排带判断与工具调用的 AI 工作流",
-        "快速发布原型 API 或网页应用并持续调整效果"
+        "在电脑上离线运行聊天模型或本地知识库",
+        "把量化模型集成到桌面端、移动端或嵌入式应用",
+        "比较不同量化方式对速度、内存和效果的影响"
       ],
-      "what_it_is": "一个可视化的大模型应用开发平台，整合工作流、智能体、知识库、模型管理和应用发布。",
-      "why_use_it": "它让开发者和产品人员用较少代码搭建完整 AI 应用，并把提示词、数据、流程和运行记录放在同一处管理。"
+      "what_it_is": "一个使用 C/C++ 实现的大模型推理项目，重点支持量化模型以及在个人电脑和边缘设备上运行。",
+      "why_use_it": "它让没有专业服务器的用户也能尝试本地模型，并适合重视离线使用、隐私或低依赖部署的场景。"
     },
     {
       "api_url": "https://api.github.com/repos/open-webui/open-webui",
@@ -232,7 +178,7 @@
       "configured_full_name": "open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "display_name": "Open WebUI",
-      "forks": 23382,
+      "forks": 23390,
       "full_name": "open-webui/open-webui",
       "issues": [
         {
@@ -256,22 +202,22 @@
       ],
       "language": "Svelte",
       "license_name": "NOASSERTION",
-      "open_issues": 182,
-      "pushed_at": "2026-12-17T00:36:17Z",
+      "open_issues": 169,
+      "pushed_at": "2026-12-18T01:23:38Z",
       "reason": "可自托管的通用 AI 交互界面",
       "release": {
-        "name": "v0.14.0",
-        "published_at": "2026-12-07T23:23:39Z",
-        "tag_name": "v0.14.0",
-        "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0"
+        "name": "v0.14.2",
+        "published_at": "2026-12-18T01:23:38Z",
+        "tag_name": "v0.14.2",
+        "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2"
       },
       "source_url": "https://github.com/open-webui/open-webui",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2517,
-      "star_delta_7d": 578,
-      "stars": 161283,
-      "trend_score": 60.7,
+      "star_delta_30d": 2505,
+      "star_delta_7d": 577,
+      "stars": 161374,
+      "trend_score": 70.0,
       "use_cases": [
         "为本地模型搭建类似常见聊天产品的操作界面",
         "建立团队内部的多模型访问入口",
@@ -286,7 +232,7 @@
       "configured_full_name": "vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "display_name": "vLLM",
-      "forks": 26344,
+      "forks": 26391,
       "full_name": "vllm-project/vllm",
       "issues": [
         {
@@ -296,7 +242,7 @@
           "url": "https://github.com/vllm-project/vllm/issues/50576"
         },
         {
-          "comments": 111,
+          "comments": 112,
           "number": 27433,
           "title": "[Feature]: Batch Invariant Feature and Performance Optimization",
           "url": "https://github.com/vllm-project/vllm/issues/27433"
@@ -310,8 +256,8 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 12799,
-      "pushed_at": "2026-12-17T02:18:54Z",
+      "open_issues": 12914,
+      "pushed_at": "2026-12-18T01:31:42Z",
       "reason": "高吞吐大模型推理与服务",
       "release": {
         "name": "v0.35.0",
@@ -322,10 +268,10 @@
       "source_url": "https://github.com/vllm-project/vllm",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1987,
-      "star_delta_7d": 382,
-      "stars": 98970,
-      "trend_score": 58.6,
+      "star_delta_30d": 1981,
+      "star_delta_7d": 396,
+      "stars": 99046,
+      "trend_score": 60.0,
       "use_cases": [
         "搭建兼容常见调用方式的大模型 API 服务",
         "为聊天机器人、智能体和 RAG 应用提供共享推理后端",
@@ -335,12 +281,174 @@
       "why_use_it": "当多个用户同时调用模型时，推理速度、显存利用率和并发能力会直接影响成本与体验；vLLM 专门解决这类服务端问题。"
     },
     {
+      "api_url": "https://api.github.com/repos/langgenius/dify",
+      "category": "AI 应用",
+      "configured_full_name": "langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "display_name": "Dify",
+      "forks": 25873,
+      "full_name": "langgenius/dify",
+      "issues": [
+        {
+          "comments": 32,
+          "number": 45584,
+          "title": "[Chore/Refactor] use sqlalchemy engine",
+          "url": "https://github.com/langgenius/dify/issues/45584"
+        },
+        {
+          "comments": 25,
+          "number": 33092,
+          "title": "[Refactor/Chore] replace json.load by pydantic",
+          "url": "https://github.com/langgenius/dify/issues/33092"
+        },
+        {
+          "comments": 24,
+          "number": 47479,
+          "title": "remove usage of `__new__` in code",
+          "url": "https://github.com/langgenius/dify/issues/47479"
+        }
+      ],
+      "language": "Python",
+      "license_name": "NOASSERTION",
+      "open_issues": 1635,
+      "pushed_at": "2026-12-18T01:25:59Z",
+      "reason": "可视化智能体工作流与 RAG 平台",
+      "release": {
+        "name": "v1.21.0",
+        "published_at": "2026-12-11T07:49:12Z",
+        "tag_name": "1.21.0",
+        "url": "https://github.com/langgenius/dify/releases/tag/1.21.0"
+      },
+      "source_url": "https://github.com/langgenius/dify",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 1936,
+      "star_delta_7d": 409,
+      "stars": 163249,
+      "trend_score": 54.3,
+      "use_cases": [
+        "制作客服、知识库问答和内部业务助手",
+        "用可视化节点编排带判断与工具调用的 AI 工作流",
+        "快速发布原型 API 或网页应用并持续调整效果"
+      ],
+      "what_it_is": "一个可视化的大模型应用开发平台，整合工作流、智能体、知识库、模型管理和应用发布。",
+      "why_use_it": "它让开发者和产品人员用较少代码搭建完整 AI 应用，并把提示词、数据、流程和运行记录放在同一处管理。"
+    },
+    {
+      "api_url": "https://api.github.com/repos/pytorch/pytorch",
+      "category": "模型框架",
+      "configured_full_name": "pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "display_name": "PyTorch",
+      "forks": 30283,
+      "full_name": "pytorch/pytorch",
+      "issues": [
+        {
+          "comments": 1797,
+          "number": 77764,
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764"
+        },
+        {
+          "comments": 1296,
+          "number": 93531,
+          "title": "TorchInductor CPU Performance Dashboard",
+          "url": "https://github.com/pytorch/pytorch/issues/93531"
+        },
+        {
+          "comments": 273,
+          "number": 191009,
+          "title": "DISABLED test_index_propagation_to_dtype_inf_cpu_halide (__main__.HalideCpuTests)",
+          "url": "https://github.com/pytorch/pytorch/issues/191009"
+        }
+      ],
+      "language": "Python",
+      "license_name": "NOASSERTION",
+      "open_issues": 19383,
+      "pushed_at": "2026-12-18T01:33:45Z",
+      "reason": "广泛使用的深度学习框架",
+      "release": {
+        "name": "PyTorch 2.16.0 Release",
+        "published_at": "2026-12-17T17:10:21Z",
+        "tag_name": "v2.16.0",
+        "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+      },
+      "source_url": "https://github.com/pytorch/pytorch",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 508,
+      "star_delta_7d": 110,
+      "stars": 106105,
+      "trend_score": 53.6,
+      "use_cases": [
+        "从头训练神经网络或微调已有模型",
+        "实现论文中的新模型、损失函数和训练方法",
+        "构建需要 GPU 加速的视觉、语音或自然语言任务"
+      ],
+      "what_it_is": "一个以 Python 为主要接口的深度学习框架，提供张量计算、自动求导、GPU 加速和神经网络组件。",
+      "why_use_it": "它代码直观、调试方便，研究社区和开源模型采用广泛；当现成 AI 工具不够用时，它让开发者能够训练或修改模型本身。"
+    },
+    {
+      "api_url": "https://api.github.com/repos/huggingface/transformers",
+      "category": "模型框架",
+      "configured_full_name": "huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "display_name": "Transformers",
+      "forks": 35525,
+      "full_name": "huggingface/transformers",
+      "issues": [
+        {
+          "comments": 80,
+          "number": 51306,
+          "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
+          "url": "https://github.com/huggingface/transformers/issues/51306"
+        },
+        {
+          "comments": 56,
+          "number": 33260,
+          "title": "Community contribution: Adding GGUF support for more architectures",
+          "url": "https://github.com/huggingface/transformers/issues/33260"
+        },
+        {
+          "comments": 41,
+          "number": 51303,
+          "title": "[Tracker] ExecuTorch bugs worked around in transformers.exporters",
+          "url": "https://github.com/huggingface/transformers/issues/51303"
+        }
+      ],
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "open_issues": 1208,
+      "pushed_at": "2026-12-18T01:31:45Z",
+      "reason": "主流多模态模型定义与推理生态",
+      "release": {
+        "name": "Patch release v5.27.1",
+        "published_at": "2026-12-11T15:38:15Z",
+        "tag_name": "v5.27.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+      },
+      "source_url": "https://github.com/huggingface/transformers",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 885,
+      "star_delta_7d": 195,
+      "stars": 169981,
+      "trend_score": 50.0,
+      "use_cases": [
+        "加载开源大模型制作聊天、分类、翻译或信息抽取应用",
+        "用自己的数据微调文本、视觉或多模态模型",
+        "快速比较不同模型，并把模型接入现有 Python 服务"
+      ],
+      "what_it_is": "一个统一使用文本、图像、音频和多模态预训练模型的 Python 工具库，覆盖模型加载、训练与推理。",
+      "why_use_it": "它把不同模型的接口尽量统一，并连接 Hugging Face 模型生态，适合不想从论文和底层代码重新实现模型的应用开发者。"
+    },
+    {
       "api_url": "https://api.github.com/repos/browser-use/browser-use",
       "category": "智能体框架",
       "configured_full_name": "browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "display_name": "browser-use",
-      "forks": 13871,
+      "forks": 13882,
       "full_name": "browser-use/browser-use",
       "issues": [
         {
@@ -364,7 +472,7 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 578,
+      "open_issues": 590,
       "pushed_at": "2026-12-16T19:51:26Z",
       "reason": "浏览器自动化智能体工具",
       "release": {
@@ -376,10 +484,10 @@
       "source_url": "https://github.com/browser-use/browser-use",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2581,
-      "star_delta_7d": 537,
-      "stars": 123704,
-      "trend_score": 52.1,
+      "star_delta_30d": 2529,
+      "star_delta_7d": 547,
+      "stars": 123780,
+      "trend_score": 49.3,
       "use_cases": [
         "自动查找并整理分散在网页中的公开信息",
         "在授权范围内填写表单或执行重复的后台操作",
@@ -394,7 +502,7 @@
       "configured_full_name": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "display_name": "LangChain",
-      "forks": 25317,
+      "forks": 25321,
       "full_name": "langchain-ai/langchain",
       "issues": [
         {
@@ -418,8 +526,8 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 849,
-      "pushed_at": "2026-12-16T22:53:23Z",
+      "open_issues": 847,
+      "pushed_at": "2026-12-17T23:52:07Z",
       "reason": "智能体与大模型应用编排平台",
       "release": {
         "name": "langchain-core==1.9.5",
@@ -430,9 +538,9 @@
       "source_url": "https://github.com/langchain-ai/langchain",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1294,
-      "star_delta_7d": 277,
-      "stars": 150884,
+      "star_delta_30d": 1188,
+      "star_delta_7d": 275,
+      "stars": 150920,
       "trend_score": 45.7,
       "use_cases": [
         "构建能够调用搜索、数据库或业务接口的智能体",
@@ -443,120 +551,12 @@
       "why_use_it": "它提供大量模型与外部工具的连接器，适合快速验证包含多个步骤的 AI 应用，并减少为每个供应商重复编写集成代码。"
     },
     {
-      "api_url": "https://api.github.com/repos/pytorch/pytorch",
-      "category": "模型框架",
-      "configured_full_name": "pytorch/pytorch",
-      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "display_name": "PyTorch",
-      "forks": 30265,
-      "full_name": "pytorch/pytorch",
-      "issues": [
-        {
-          "comments": 1797,
-          "number": 77764,
-          "title": "General MPS op coverage tracking issue",
-          "url": "https://github.com/pytorch/pytorch/issues/77764"
-        },
-        {
-          "comments": 1296,
-          "number": 93531,
-          "title": "TorchInductor CPU Performance Dashboard",
-          "url": "https://github.com/pytorch/pytorch/issues/93531"
-        },
-        {
-          "comments": 271,
-          "number": 141287,
-          "title": "MPS operator coverage tracking issue (2.6+ version)",
-          "url": "https://github.com/pytorch/pytorch/issues/141287"
-        }
-      ],
-      "language": "Python",
-      "license_name": "NOASSERTION",
-      "open_issues": 19633,
-      "pushed_at": "2026-12-17T02:34:27Z",
-      "reason": "广泛使用的深度学习框架",
-      "release": {
-        "name": "PyTorch 2.15.0 Release",
-        "published_at": "2026-10-28T17:09:49Z",
-        "tag_name": "v2.15.0",
-        "url": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0"
-      },
-      "source_url": "https://github.com/pytorch/pytorch",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 508,
-      "star_delta_7d": 73,
-      "stars": 106054,
-      "trend_score": 45.0,
-      "use_cases": [
-        "从头训练神经网络或微调已有模型",
-        "实现论文中的新模型、损失函数和训练方法",
-        "构建需要 GPU 加速的视觉、语音或自然语言任务"
-      ],
-      "what_it_is": "一个以 Python 为主要接口的深度学习框架，提供张量计算、自动求导、GPU 加速和神经网络组件。",
-      "why_use_it": "它代码直观、调试方便，研究社区和开源模型采用广泛；当现成 AI 工具不够用时，它让开发者能够训练或修改模型本身。"
-    },
-    {
-      "api_url": "https://api.github.com/repos/huggingface/transformers",
-      "category": "模型框架",
-      "configured_full_name": "huggingface/transformers",
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "display_name": "Transformers",
-      "forks": 35518,
-      "full_name": "huggingface/transformers",
-      "issues": [
-        {
-          "comments": 72,
-          "number": 51306,
-          "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
-          "url": "https://github.com/huggingface/transformers/issues/51306"
-        },
-        {
-          "comments": 55,
-          "number": 33260,
-          "title": "Community contribution: Adding GGUF support for more architectures",
-          "url": "https://github.com/huggingface/transformers/issues/33260"
-        },
-        {
-          "comments": 40,
-          "number": 51303,
-          "title": "[Tracker] ExecuTorch bugs worked around in transformers.exporters",
-          "url": "https://github.com/huggingface/transformers/issues/51303"
-        }
-      ],
-      "language": "Python",
-      "license_name": "Apache-2.0",
-      "open_issues": 1202,
-      "pushed_at": "2026-12-17T02:09:45Z",
-      "reason": "主流多模态模型定义与推理生态",
-      "release": {
-        "name": "Patch release v5.27.1",
-        "published_at": "2026-12-11T15:38:15Z",
-        "tag_name": "v5.27.1",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
-      },
-      "source_url": "https://github.com/huggingface/transformers",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 892,
-      "star_delta_7d": 166,
-      "stars": 169918,
-      "trend_score": 43.6,
-      "use_cases": [
-        "加载开源大模型制作聊天、分类、翻译或信息抽取应用",
-        "用自己的数据微调文本、视觉或多模态模型",
-        "快速比较不同模型，并把模型接入现有 Python 服务"
-      ],
-      "what_it_is": "一个统一使用文本、图像、音频和多模态预训练模型的 Python 工具库，覆盖模型加载、训练与推理。",
-      "why_use_it": "它把不同模型的接口尽量统一，并连接 Hugging Face 模型生态，适合不想从论文和底层代码重新实现模型的应用开发者。"
-    },
-    {
       "api_url": "https://api.github.com/repos/lobehub/lobehub",
       "category": "AI 应用",
       "configured_full_name": "lobehub/lobehub",
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "display_name": "LobeHub",
-      "forks": 16431,
+      "forks": 16434,
       "full_name": "lobehub/lobehub",
       "issues": [
         {
@@ -580,8 +580,8 @@
       ],
       "language": "TypeScript",
       "license_name": "NOASSERTION",
-      "open_issues": 1400,
-      "pushed_at": "2026-12-17T02:11:54Z",
+      "open_issues": 1430,
+      "pushed_at": "2026-12-18T00:14:51Z",
       "reason": "智能体组织、运行与交互平台",
       "release": {
         "name": "🚀 Release v2.3.9",
@@ -592,10 +592,10 @@
       "source_url": "https://github.com/lobehub/lobehub",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1140,
-      "star_delta_7d": 146,
-      "stars": 86722,
-      "trend_score": 37.9,
+      "star_delta_30d": 1076,
+      "star_delta_7d": 139,
+      "stars": 86738,
+      "trend_score": 33.6,
       "use_cases": [
         "创建分别负责写作、学习、编程等任务的个人助手",
         "统一使用和比较不同模型服务",
@@ -603,60 +603,6 @@
       ],
       "what_it_is": "一个面向多模型和智能体使用的开源工作空间，提供对话、知识管理、工具扩展和智能体组织界面。",
       "why_use_it": "它更接近可直接使用的 AI 工作台，而不是底层开发框架，适合希望集中管理模型、助手和日常任务的个人或团队。"
-    },
-    {
-      "api_url": "https://api.github.com/repos/huggingface/smolagents",
-      "category": "智能体框架",
-      "configured_full_name": "huggingface/smolagents",
-      "description": "🤗 smolagents: a barebones library for agents that think in code.",
-      "display_name": "smolagents",
-      "forks": 3348,
-      "full_name": "huggingface/smolagents",
-      "issues": [
-        {
-          "comments": 39,
-          "number": 201,
-          "title": "Repeatedly getting \"Error in code parsing: Your code snippet is invalid\"",
-          "url": "https://github.com/huggingface/smolagents/issues/201"
-        },
-        {
-          "comments": 33,
-          "number": 2117,
-          "title": "ENH: Add pre-tool-call authorization layer to MultiStepAgent",
-          "url": "https://github.com/huggingface/smolagents/issues/2117"
-        },
-        {
-          "comments": 17,
-          "number": 2654,
-          "title": "ENH: [Feature] Governance middleware hooks for tool/code execution (PII blocking, cost caps, tool authorization)",
-          "url": "https://github.com/huggingface/smolagents/issues/2654"
-        }
-      ],
-      "language": "Python",
-      "license_name": "Apache-2.0",
-      "open_issues": 700,
-      "pushed_at": "2026-12-16T19:31:26Z",
-      "reason": "轻量代码型智能体库",
-      "release": {
-        "name": "v1.26.1",
-        "published_at": "2026-12-16T19:34:24Z",
-        "tag_name": "v1.26.1",
-        "url": "https://github.com/huggingface/smolagents/releases/tag/v1.26.1"
-      },
-      "source_url": "https://github.com/huggingface/smolagents",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 466,
-      "star_delta_7d": 103,
-      "stars": 30853,
-      "trend_score": 29.3,
-      "use_cases": [
-        "快速制作能够调用 Python 函数或外部工具的智能体",
-        "试验代码智能体、工具调用和不同模型后端",
-        "学习并调试智能体执行过程"
-      ],
-      "what_it_is": "Hugging Face 推出的轻量智能体库，强调用较少的抽象实现工具调用和代码型智能体。",
-      "why_use_it": "它结构相对精简，方便开发者理解智能体如何思考和调用工具，适合原型、小项目或学习，而不必先掌握庞大的框架。"
     },
     {
       "api_url": "https://api.github.com/repos/tensorflow/tensorflow",
@@ -688,8 +634,8 @@
       ],
       "language": "C++",
       "license_name": "Apache-2.0",
-      "open_issues": 3480,
-      "pushed_at": "2026-12-17T02:32:04Z",
+      "open_issues": 3491,
+      "pushed_at": "2026-12-18T01:34:14Z",
       "reason": "成熟的机器学习与部署框架",
       "release": {
         "name": "TensorFlow 2.22.0",
@@ -700,10 +646,10 @@
       "source_url": "https://github.com/tensorflow/tensorflow",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": -1452,
-      "star_delta_7d": -1190,
-      "stars": 200191,
-      "trend_score": 25.0,
+      "star_delta_30d": -1386,
+      "star_delta_7d": -1172,
+      "stars": 200222,
+      "trend_score": 27.1,
       "use_cases": [
         "使用 Keras 训练分类、预测和推荐模型",
         "将模型部署到移动端、边缘设备或生产服务",
@@ -713,12 +659,66 @@
       "why_use_it": "它的工程化与部署工具成熟，尤其适合已有 TensorFlow 技术栈，或需要把模型部署到服务器、浏览器和移动设备的团队。"
     },
     {
+      "api_url": "https://api.github.com/repos/huggingface/smolagents",
+      "category": "智能体框架",
+      "configured_full_name": "huggingface/smolagents",
+      "description": "🤗 smolagents: a barebones library for agents that think in code.",
+      "display_name": "smolagents",
+      "forks": 3358,
+      "full_name": "huggingface/smolagents",
+      "issues": [
+        {
+          "comments": 39,
+          "number": 201,
+          "title": "Repeatedly getting \"Error in code parsing: Your code snippet is invalid\"",
+          "url": "https://github.com/huggingface/smolagents/issues/201"
+        },
+        {
+          "comments": 34,
+          "number": 2117,
+          "title": "ENH: Add pre-tool-call authorization layer to MultiStepAgent",
+          "url": "https://github.com/huggingface/smolagents/issues/2117"
+        },
+        {
+          "comments": 17,
+          "number": 2654,
+          "title": "ENH: [Feature] Governance middleware hooks for tool/code execution (PII blocking, cost caps, tool authorization)",
+          "url": "https://github.com/huggingface/smolagents/issues/2654"
+        }
+      ],
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "open_issues": 714,
+      "pushed_at": "2026-12-17T13:50:52Z",
+      "reason": "轻量代码型智能体库",
+      "release": {
+        "name": "v1.26.1",
+        "published_at": "2026-12-16T19:34:24Z",
+        "tag_name": "v1.26.1",
+        "url": "https://github.com/huggingface/smolagents/releases/tag/v1.26.1"
+      },
+      "source_url": "https://github.com/huggingface/smolagents",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 473,
+      "star_delta_7d": 106,
+      "stars": 30873,
+      "trend_score": 26.4,
+      "use_cases": [
+        "快速制作能够调用 Python 函数或外部工具的智能体",
+        "试验代码智能体、工具调用和不同模型后端",
+        "学习并调试智能体执行过程"
+      ],
+      "what_it_is": "Hugging Face 推出的轻量智能体库，强调用较少的抽象实现工具调用和代码型智能体。",
+      "why_use_it": "它结构相对精简，方便开发者理解智能体如何思考和调用工具，适合原型、小项目或学习，而不必先掌握庞大的框架。"
+    },
+    {
       "api_url": "https://api.github.com/repos/run-llama/llama_index",
       "category": "智能体框架",
       "configured_full_name": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "display_name": "LlamaIndex",
-      "forks": 8830,
+      "forks": 8844,
       "full_name": "run-llama/llama_index",
       "issues": [
         {
@@ -742,8 +742,8 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 1755,
-      "pushed_at": "2026-12-16T23:25:26Z",
+      "open_issues": 1773,
+      "pushed_at": "2026-12-17T19:18:34Z",
       "reason": "面向数据与文档的大模型应用框架",
       "release": {
         "name": "v0.14.26",
@@ -754,10 +754,10 @@
       "source_url": "https://github.com/run-llama/llama_index",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 359,
-      "star_delta_7d": 69,
-      "stars": 53272,
-      "trend_score": 18.6,
+      "star_delta_30d": 360,
+      "star_delta_7d": 65,
+      "stars": 53285,
+      "trend_score": 16.4,
       "use_cases": [
         "制作面向课程资料、公司文档或个人笔记的知识库问答",
         "构建 RAG 检索流程和带引用来源的助手",
@@ -772,7 +772,7 @@
       "configured_full_name": "microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "display_name": "AutoGen",
-      "forks": 9475,
+      "forks": 9473,
       "full_name": "microsoft/autogen",
       "issues": [
         {
@@ -808,9 +808,9 @@
       "source_url": "https://github.com/microsoft/autogen",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 144,
-      "star_delta_7d": 18,
-      "stars": 62005,
+      "star_delta_30d": 129,
+      "star_delta_7d": 20,
+      "stars": 62006,
       "trend_score": 13.6,
       "use_cases": [
         "组合规划者、执行者和审查者完成复杂任务",
@@ -822,7 +822,7 @@
     }
   ],
   "schema_version": 1,
-  "snapshot_days": 82,
+  "snapshot_days": 83,
   "status": "ready",
   "weekly_report": {
     "path": "reports/2026-W51.md",
