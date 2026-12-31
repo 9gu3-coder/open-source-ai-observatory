@@ -6,71 +6,17 @@
     "stale": 0,
     "succeeded": 15
   },
-  "generated_at": "2026-12-30T02:50:51.408274Z",
-  "latest_date": "2026-12-30",
+  "generated_at": "2026-12-31T02:51:39.377320Z",
+  "latest_date": "2026-12-31",
   "notice": "热度反映关注与活跃变化，不代表项目质量",
   "repositories": [
-    {
-      "api_url": "https://api.github.com/repos/ollama/ollama",
-      "category": "AI 应用",
-      "configured_full_name": "ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "display_name": "Ollama",
-      "forks": 20008,
-      "full_name": "ollama/ollama",
-      "issues": [
-        {
-          "comments": 174,
-          "number": 1016,
-          "title": "Support AMD GPUs on Intel Macs",
-          "url": "https://github.com/ollama/ollama/issues/1016"
-        },
-        {
-          "comments": 162,
-          "number": 941,
-          "title": "`digest mismatch` on download",
-          "url": "https://github.com/ollama/ollama/issues/941"
-        },
-        {
-          "comments": 116,
-          "number": 5245,
-          "title": "Allow importing multi-file GGUF models",
-          "url": "https://github.com/ollama/ollama/issues/5245"
-        }
-      ],
-      "language": "Go",
-      "license_name": "MIT",
-      "open_issues": 5414,
-      "pushed_at": "2026-12-30T02:50:12Z",
-      "reason": "本地运行开放模型的常用工具",
-      "release": {
-        "name": "v0.40.26",
-        "published_at": "2026-12-24T04:43:37Z",
-        "tag_name": "v0.40.26",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
-      },
-      "source_url": "https://github.com/ollama/ollama",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 3457,
-      "star_delta_7d": 665,
-      "stars": 191884,
-      "trend_score": 86.4,
-      "use_cases": [
-        "在电脑上快速试用不同的开源聊天或嵌入模型",
-        "为本地开发的聊天、RAG 和智能体应用提供模型后端",
-        "在不把数据发送到外部服务的情况下处理私有内容"
-      ],
-      "what_it_is": "一个在个人电脑上下载、管理和运行开放模型的工具，同时提供命令行和本地 API。",
-      "why_use_it": "它把模型文件、运行参数和服务接口封装起来，降低本地大模型的上手门槛，适合学习、隐私敏感和无需联网的开发环境。"
-    },
     {
       "api_url": "https://api.github.com/repos/Comfy-Org/ComfyUI",
       "category": "AI 应用",
       "configured_full_name": "Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "display_name": "ComfyUI",
-      "forks": 18600,
+      "forks": 18629,
       "full_name": "Comfy-Org/ComfyUI",
       "issues": [
         {
@@ -94,8 +40,8 @@
       ],
       "language": "Python",
       "license_name": "GPL-3.0",
-      "open_issues": 5999,
-      "pushed_at": "2026-12-29T21:34:51Z",
+      "open_issues": 6020,
+      "pushed_at": "2026-12-31T01:45:27Z",
       "reason": "节点式生成式图像工作流",
       "release": {
         "name": "v0.50.0",
@@ -106,10 +52,10 @@
       "source_url": "https://github.com/Comfy-Org/ComfyUI",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 4756,
-      "star_delta_7d": 1107,
-      "stars": 153835,
-      "trend_score": 77.1,
+      "star_delta_30d": 4743,
+      "star_delta_7d": 1112,
+      "stars": 154007,
+      "trend_score": 85.7,
       "use_cases": [
         "设计并保存可重复运行的文生图、图生图流程",
         "组合 LoRA、ControlNet 和各种后处理节点进行创作",
@@ -124,7 +70,7 @@
       "configured_full_name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "display_name": "llama.cpp",
-      "forks": 28110,
+      "forks": 28173,
       "full_name": "ggml-org/llama.cpp",
       "issues": [
         {
@@ -148,8 +94,8 @@
       ],
       "language": "C++",
       "license_name": "MIT",
-      "open_issues": 3550,
-      "pushed_at": "2026-12-29T23:26:56Z",
+      "open_issues": 3578,
+      "pushed_at": "2026-12-31T02:35:25Z",
       "reason": "本地与边缘设备上的轻量模型推理",
       "release": {
         "name": "v1.2.0",
@@ -160,10 +106,10 @@
       "source_url": "https://github.com/ggml-org/llama.cpp",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 4702,
-      "star_delta_7d": 787,
-      "stars": 141220,
-      "trend_score": 72.1,
+      "star_delta_30d": 4692,
+      "star_delta_7d": 765,
+      "stars": 141350,
+      "trend_score": 80.7,
       "use_cases": [
         "在电脑上离线运行聊天模型或本地知识库",
         "把量化模型集成到桌面端、移动端或嵌入式应用",
@@ -173,12 +119,66 @@
       "why_use_it": "它让没有专业服务器的用户也能尝试本地模型，并适合重视离线使用、隐私或低依赖部署的场景。"
     },
     {
+      "api_url": "https://api.github.com/repos/ollama/ollama",
+      "category": "AI 应用",
+      "configured_full_name": "ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "display_name": "Ollama",
+      "forks": 20031,
+      "full_name": "ollama/ollama",
+      "issues": [
+        {
+          "comments": 174,
+          "number": 1016,
+          "title": "Support AMD GPUs on Intel Macs",
+          "url": "https://github.com/ollama/ollama/issues/1016"
+        },
+        {
+          "comments": 162,
+          "number": 941,
+          "title": "`digest mismatch` on download",
+          "url": "https://github.com/ollama/ollama/issues/941"
+        },
+        {
+          "comments": 116,
+          "number": 5245,
+          "title": "Allow importing multi-file GGUF models",
+          "url": "https://github.com/ollama/ollama/issues/5245"
+        }
+      ],
+      "language": "Go",
+      "license_name": "MIT",
+      "open_issues": 5294,
+      "pushed_at": "2026-12-31T01:43:42Z",
+      "reason": "本地运行开放模型的常用工具",
+      "release": {
+        "name": "v0.40.26",
+        "published_at": "2026-12-24T04:43:37Z",
+        "tag_name": "v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+      },
+      "source_url": "https://github.com/ollama/ollama",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 3438,
+      "star_delta_7d": 688,
+      "stars": 191991,
+      "trend_score": 77.9,
+      "use_cases": [
+        "在电脑上快速试用不同的开源聊天或嵌入模型",
+        "为本地开发的聊天、RAG 和智能体应用提供模型后端",
+        "在不把数据发送到外部服务的情况下处理私有内容"
+      ],
+      "what_it_is": "一个在个人电脑上下载、管理和运行开放模型的工具，同时提供命令行和本地 API。",
+      "why_use_it": "它把模型文件、运行参数和服务接口封装起来，降低本地大模型的上手门槛，适合学习、隐私敏感和无需联网的开发环境。"
+    },
+    {
       "api_url": "https://api.github.com/repos/vllm-project/vllm",
       "category": "推理引擎",
       "configured_full_name": "vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "display_name": "vLLM",
-      "forks": 27007,
+      "forks": 27072,
       "full_name": "vllm-project/vllm",
       "issues": [
         {
@@ -202,8 +202,8 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 14764,
-      "pushed_at": "2026-12-30T02:44:32Z",
+      "open_issues": 14930,
+      "pushed_at": "2026-12-31T02:09:35Z",
       "reason": "高吞吐大模型推理与服务",
       "release": {
         "name": "v0.36.0",
@@ -214,10 +214,10 @@
       "source_url": "https://github.com/vllm-project/vllm",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2064,
-      "star_delta_7d": 404,
-      "stars": 99844,
-      "trend_score": 67.9,
+      "star_delta_30d": 2061,
+      "star_delta_7d": 380,
+      "stars": 99921,
+      "trend_score": 69.3,
       "use_cases": [
         "搭建兼容常见调用方式的大模型 API 服务",
         "为聊天机器人、智能体和 RAG 应用提供共享推理后端",
@@ -232,7 +232,7 @@
       "configured_full_name": "open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "display_name": "Open WebUI",
-      "forks": 23524,
+      "forks": 23539,
       "full_name": "open-webui/open-webui",
       "issues": [
         {
@@ -256,8 +256,8 @@
       ],
       "language": "Svelte",
       "license_name": "NOASSERTION",
-      "open_issues": 316,
-      "pushed_at": "2026-12-30T02:24:06Z",
+      "open_issues": 320,
+      "pushed_at": "2026-12-30T23:05:43Z",
       "reason": "可自托管的通用 AI 交互界面",
       "release": {
         "name": "v0.14.3",
@@ -268,10 +268,10 @@
       "source_url": "https://github.com/open-webui/open-webui",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2732,
-      "star_delta_7d": 611,
-      "stars": 162486,
-      "trend_score": 67.1,
+      "star_delta_30d": 2718,
+      "star_delta_7d": 559,
+      "stars": 162549,
+      "trend_score": 64.3,
       "use_cases": [
         "为本地模型搭建类似常见聊天产品的操作界面",
         "建立团队内部的多模型访问入口",
@@ -281,12 +281,66 @@
       "why_use_it": "它省去了从零开发聊天前端的工作，让个人或团队更快获得统一的模型入口，并能把界面和数据放在自己控制的环境中。"
     },
     {
+      "api_url": "https://api.github.com/repos/pytorch/pytorch",
+      "category": "模型框架",
+      "configured_full_name": "pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "display_name": "PyTorch",
+      "forks": 30432,
+      "full_name": "pytorch/pytorch",
+      "issues": [
+        {
+          "comments": 1797,
+          "number": 77764,
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764"
+        },
+        {
+          "comments": 1296,
+          "number": 93531,
+          "title": "TorchInductor CPU Performance Dashboard",
+          "url": "https://github.com/pytorch/pytorch/issues/93531"
+        },
+        {
+          "comments": 285,
+          "number": 191009,
+          "title": "DISABLED test_index_propagation_to_dtype_inf_cpu_halide (__main__.HalideCpuTests)",
+          "url": "https://github.com/pytorch/pytorch/issues/191009"
+        }
+      ],
+      "language": "Python",
+      "license_name": "NOASSERTION",
+      "open_issues": 19992,
+      "pushed_at": "2026-12-31T02:39:12Z",
+      "reason": "广泛使用的深度学习框架",
+      "release": {
+        "name": "PyTorch 2.16.0 Release",
+        "published_at": "2026-12-17T17:10:21Z",
+        "tag_name": "v2.16.0",
+        "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+      },
+      "source_url": "https://github.com/pytorch/pytorch",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 833,
+      "star_delta_7d": 256,
+      "stars": 106588,
+      "trend_score": 55.0,
+      "use_cases": [
+        "从头训练神经网络或微调已有模型",
+        "实现论文中的新模型、损失函数和训练方法",
+        "构建需要 GPU 加速的视觉、语音或自然语言任务"
+      ],
+      "what_it_is": "一个以 Python 为主要接口的深度学习框架，提供张量计算、自动求导、GPU 加速和神经网络组件。",
+      "why_use_it": "它代码直观、调试方便，研究社区和开源模型采用广泛；当现成 AI 工具不够用时，它让开发者能够训练或修改模型本身。"
+    },
+    {
       "api_url": "https://api.github.com/repos/langgenius/dify",
       "category": "AI 应用",
       "configured_full_name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "display_name": "Dify",
-      "forks": 26058,
+      "forks": 26069,
       "full_name": "langgenius/dify",
       "issues": [
         {
@@ -310,8 +364,8 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 1855,
-      "pushed_at": "2026-12-30T02:45:22Z",
+      "open_issues": 1821,
+      "pushed_at": "2026-12-30T15:26:10Z",
       "reason": "可视化智能体工作流与 RAG 平台",
       "release": {
         "name": "v1.21.1",
@@ -322,10 +376,10 @@
       "source_url": "https://github.com/langgenius/dify",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1890,
-      "star_delta_7d": 354,
-      "stars": 163959,
-      "trend_score": 60.0,
+      "star_delta_30d": 1883,
+      "star_delta_7d": 332,
+      "stars": 164009,
+      "trend_score": 52.9,
       "use_cases": [
         "制作客服、知识库问答和内部业务助手",
         "用可视化节点编排带判断与工具调用的 AI 工作流",
@@ -335,58 +389,58 @@
       "why_use_it": "它让开发者和产品人员用较少代码搭建完整 AI 应用，并把提示词、数据、流程和运行记录放在同一处管理。"
     },
     {
-      "api_url": "https://api.github.com/repos/pytorch/pytorch",
+      "api_url": "https://api.github.com/repos/huggingface/transformers",
       "category": "模型框架",
-      "configured_full_name": "pytorch/pytorch",
-      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "display_name": "PyTorch",
-      "forks": 30417,
-      "full_name": "pytorch/pytorch",
+      "configured_full_name": "huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "display_name": "Transformers",
+      "forks": 35671,
+      "full_name": "huggingface/transformers",
       "issues": [
         {
-          "comments": 1797,
-          "number": 77764,
-          "title": "General MPS op coverage tracking issue",
-          "url": "https://github.com/pytorch/pytorch/issues/77764"
+          "comments": 94,
+          "number": 51306,
+          "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
+          "url": "https://github.com/huggingface/transformers/issues/51306"
         },
         {
-          "comments": 1296,
-          "number": 93531,
-          "title": "TorchInductor CPU Performance Dashboard",
-          "url": "https://github.com/pytorch/pytorch/issues/93531"
+          "comments": 56,
+          "number": 33260,
+          "title": "Community contribution: Adding GGUF support for more architectures",
+          "url": "https://github.com/huggingface/transformers/issues/33260"
         },
         {
-          "comments": 283,
-          "number": 191009,
-          "title": "DISABLED test_index_propagation_to_dtype_inf_cpu_halide (__main__.HalideCpuTests)",
-          "url": "https://github.com/pytorch/pytorch/issues/191009"
+          "comments": 46,
+          "number": 51303,
+          "title": "[Tracker] ExecuTorch bugs worked around in transformers.exporters",
+          "url": "https://github.com/huggingface/transformers/issues/51303"
         }
       ],
       "language": "Python",
-      "license_name": "NOASSERTION",
-      "open_issues": 20032,
-      "pushed_at": "2026-12-30T02:49:28Z",
-      "reason": "广泛使用的深度学习框架",
+      "license_name": "Apache-2.0",
+      "open_issues": 1252,
+      "pushed_at": "2026-12-31T00:15:20Z",
+      "reason": "主流多模态模型定义与推理生态",
       "release": {
-        "name": "PyTorch 2.16.0 Release",
-        "published_at": "2026-12-17T17:10:21Z",
-        "tag_name": "v2.16.0",
-        "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+        "name": "Patch release v5.27.1",
+        "published_at": "2026-12-11T15:38:15Z",
+        "tag_name": "v5.27.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
       },
-      "source_url": "https://github.com/pytorch/pytorch",
+      "source_url": "https://github.com/huggingface/transformers",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 850,
-      "star_delta_7d": 277,
-      "stars": 106560,
-      "trend_score": 56.4,
+      "star_delta_30d": 1143,
+      "star_delta_7d": 291,
+      "stars": 170540,
+      "trend_score": 46.4,
       "use_cases": [
-        "从头训练神经网络或微调已有模型",
-        "实现论文中的新模型、损失函数和训练方法",
-        "构建需要 GPU 加速的视觉、语音或自然语言任务"
+        "加载开源大模型制作聊天、分类、翻译或信息抽取应用",
+        "用自己的数据微调文本、视觉或多模态模型",
+        "快速比较不同模型，并把模型接入现有 Python 服务"
       ],
-      "what_it_is": "一个以 Python 为主要接口的深度学习框架，提供张量计算、自动求导、GPU 加速和神经网络组件。",
-      "why_use_it": "它代码直观、调试方便，研究社区和开源模型采用广泛；当现成 AI 工具不够用时，它让开发者能够训练或修改模型本身。"
+      "what_it_is": "一个统一使用文本、图像、音频和多模态预训练模型的 Python 工具库，覆盖模型加载、训练与推理。",
+      "why_use_it": "它把不同模型的接口尽量统一，并连接 Hugging Face 模型生态，适合不想从论文和底层代码重新实现模型的应用开发者。"
     },
     {
       "api_url": "https://api.github.com/repos/browser-use/browser-use",
@@ -394,7 +448,7 @@
       "configured_full_name": "browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents.",
       "display_name": "browser-use",
-      "forks": 14030,
+      "forks": 14043,
       "full_name": "browser-use/browser-use",
       "issues": [
         {
@@ -418,7 +472,7 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 541,
+      "open_issues": 545,
       "pushed_at": "2026-12-28T19:28:53Z",
       "reason": "浏览器自动化智能体工具",
       "release": {
@@ -430,9 +484,9 @@
       "source_url": "https://github.com/browser-use/browser-use",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2365,
-      "star_delta_7d": 440,
-      "stars": 124663,
+      "star_delta_30d": 2360,
+      "star_delta_7d": 436,
+      "stars": 124727,
       "trend_score": 46.4,
       "use_cases": [
         "自动查找并整理分散在网页中的公开信息",
@@ -443,120 +497,12 @@
       "why_use_it": "很多网站没有可用 API，只能通过界面操作；它为 AI 应用提供浏览器这一执行入口，适合自动化重复但仍需判断的网页流程。"
     },
     {
-      "api_url": "https://api.github.com/repos/langchain-ai/langchain",
-      "category": "智能体框架",
-      "configured_full_name": "langchain-ai/langchain",
-      "description": "The agent engineering platform.",
-      "display_name": "LangChain",
-      "forks": 25413,
-      "full_name": "langchain-ai/langchain",
-      "issues": [
-        {
-          "comments": 44,
-          "number": 31802,
-          "title": "`EvaluationResult.feedback_config` silently drops unknown or partial dict fields without error",
-          "url": "https://github.com/langchain-ai/langchain/issues/31802"
-        },
-        {
-          "comments": 43,
-          "number": 32197,
-          "title": "Support structured output with Pydantic models in `langchain-huggingface`",
-          "url": "https://github.com/langchain-ai/langchain/issues/32197"
-        },
-        {
-          "comments": 35,
-          "number": 32885,
-          "title": "Harmony: bad request on gpt-oss-120b and tool calls with `create_react_agent`",
-          "url": "https://github.com/langchain-ai/langchain/issues/32885"
-        }
-      ],
-      "language": "Python",
-      "license_name": "MIT",
-      "open_issues": 894,
-      "pushed_at": "2026-12-30T00:06:47Z",
-      "reason": "智能体与大模型应用编排平台",
-      "release": {
-        "name": "langchain-core==1.9.8",
-        "published_at": "2026-12-29T02:04:11Z",
-        "tag_name": "langchain-core==1.9.8",
-        "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
-      },
-      "source_url": "https://github.com/langchain-ai/langchain",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 1217,
-      "star_delta_7d": 211,
-      "stars": 151336,
-      "trend_score": 42.9,
-      "use_cases": [
-        "构建能够调用搜索、数据库或业务接口的智能体",
-        "编排问答、提取、审核等多步骤大模型工作流",
-        "在多个模型提供商之间切换并统一应用接口"
-      ],
-      "what_it_is": "一个用于组合大模型、提示词、工具、检索和智能体流程的应用开发框架。",
-      "why_use_it": "它提供大量模型与外部工具的连接器，适合快速验证包含多个步骤的 AI 应用，并减少为每个供应商重复编写集成代码。"
-    },
-    {
-      "api_url": "https://api.github.com/repos/huggingface/transformers",
-      "category": "模型框架",
-      "configured_full_name": "huggingface/transformers",
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "display_name": "Transformers",
-      "forks": 35657,
-      "full_name": "huggingface/transformers",
-      "issues": [
-        {
-          "comments": 94,
-          "number": 51306,
-          "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
-          "url": "https://github.com/huggingface/transformers/issues/51306"
-        },
-        {
-          "comments": 56,
-          "number": 33260,
-          "title": "Community contribution: Adding GGUF support for more architectures",
-          "url": "https://github.com/huggingface/transformers/issues/33260"
-        },
-        {
-          "comments": 45,
-          "number": 51303,
-          "title": "[Tracker] ExecuTorch bugs worked around in transformers.exporters",
-          "url": "https://github.com/huggingface/transformers/issues/51303"
-        }
-      ],
-      "language": "Python",
-      "license_name": "Apache-2.0",
-      "open_issues": 1264,
-      "pushed_at": "2026-12-29T22:54:09Z",
-      "reason": "主流多模态模型定义与推理生态",
-      "release": {
-        "name": "Patch release v5.27.1",
-        "published_at": "2026-12-11T15:38:15Z",
-        "tag_name": "v5.27.1",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
-      },
-      "source_url": "https://github.com/huggingface/transformers",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 1173,
-      "star_delta_7d": 322,
-      "stars": 170507,
-      "trend_score": 42.1,
-      "use_cases": [
-        "加载开源大模型制作聊天、分类、翻译或信息抽取应用",
-        "用自己的数据微调文本、视觉或多模态模型",
-        "快速比较不同模型，并把模型接入现有 Python 服务"
-      ],
-      "what_it_is": "一个统一使用文本、图像、音频和多模态预训练模型的 Python 工具库，覆盖模型加载、训练与推理。",
-      "why_use_it": "它把不同模型的接口尽量统一，并连接 Hugging Face 模型生态，适合不想从论文和底层代码重新实现模型的应用开发者。"
-    },
-    {
       "api_url": "https://api.github.com/repos/lobehub/lobehub",
       "category": "AI 应用",
       "configured_full_name": "lobehub/lobehub",
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "display_name": "LobeHub",
-      "forks": 16522,
+      "forks": 16517,
       "full_name": "lobehub/lobehub",
       "issues": [
         {
@@ -580,8 +526,8 @@
       ],
       "language": "TypeScript",
       "license_name": "NOASSERTION",
-      "open_issues": 1377,
-      "pushed_at": "2026-12-30T02:48:30Z",
+      "open_issues": 1370,
+      "pushed_at": "2026-12-31T02:51:05Z",
       "reason": "智能体组织、运行与交互平台",
       "release": {
         "name": "🚀 Release v2.3.12",
@@ -592,10 +538,10 @@
       "source_url": "https://github.com/lobehub/lobehub",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 771,
-      "star_delta_7d": 131,
-      "stars": 87010,
-      "trend_score": 40.7,
+      "star_delta_30d": 750,
+      "star_delta_7d": 119,
+      "stars": 87023,
+      "trend_score": 43.6,
       "use_cases": [
         "创建分别负责写作、学习、编程等任务的个人助手",
         "统一使用和比较不同模型服务",
@@ -605,12 +551,66 @@
       "why_use_it": "它更接近可直接使用的 AI 工作台，而不是底层开发框架，适合希望集中管理模型、助手和日常任务的个人或团队。"
     },
     {
+      "api_url": "https://api.github.com/repos/langchain-ai/langchain",
+      "category": "智能体框架",
+      "configured_full_name": "langchain-ai/langchain",
+      "description": "The agent engineering platform.",
+      "display_name": "LangChain",
+      "forks": 25421,
+      "full_name": "langchain-ai/langchain",
+      "issues": [
+        {
+          "comments": 44,
+          "number": 31802,
+          "title": "`EvaluationResult.feedback_config` silently drops unknown or partial dict fields without error",
+          "url": "https://github.com/langchain-ai/langchain/issues/31802"
+        },
+        {
+          "comments": 43,
+          "number": 32197,
+          "title": "Support structured output with Pydantic models in `langchain-huggingface`",
+          "url": "https://github.com/langchain-ai/langchain/issues/32197"
+        },
+        {
+          "comments": 35,
+          "number": 32885,
+          "title": "Harmony: bad request on gpt-oss-120b and tool calls with `create_react_agent`",
+          "url": "https://github.com/langchain-ai/langchain/issues/32885"
+        }
+      ],
+      "language": "Python",
+      "license_name": "MIT",
+      "open_issues": 900,
+      "pushed_at": "2026-12-30T08:09:49Z",
+      "reason": "智能体与大模型应用编排平台",
+      "release": {
+        "name": "langchain-core==1.9.8",
+        "published_at": "2026-12-29T02:04:11Z",
+        "tag_name": "langchain-core==1.9.8",
+        "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
+      },
+      "source_url": "https://github.com/langchain-ai/langchain",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 1215,
+      "star_delta_7d": 219,
+      "stars": 151377,
+      "trend_score": 42.9,
+      "use_cases": [
+        "构建能够调用搜索、数据库或业务接口的智能体",
+        "编排问答、提取、审核等多步骤大模型工作流",
+        "在多个模型提供商之间切换并统一应用接口"
+      ],
+      "what_it_is": "一个用于组合大模型、提示词、工具、检索和智能体流程的应用开发框架。",
+      "why_use_it": "它提供大量模型与外部工具的连接器，适合快速验证包含多个步骤的 AI 应用，并减少为每个供应商重复编写集成代码。"
+    },
+    {
       "api_url": "https://api.github.com/repos/tensorflow/tensorflow",
       "category": "模型框架",
       "configured_full_name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "display_name": "TensorFlow",
-      "forks": 76839,
+      "forks": 76844,
       "full_name": "tensorflow/tensorflow",
       "issues": [
         {
@@ -634,8 +634,8 @@
       ],
       "language": "C++",
       "license_name": "Apache-2.0",
-      "open_issues": 3708,
-      "pushed_at": "2026-12-30T02:46:12Z",
+      "open_issues": 3704,
+      "pushed_at": "2026-12-31T02:47:24Z",
       "reason": "成熟的机器学习与部署框架",
       "release": {
         "name": "TensorFlow 2.22.1",
@@ -646,9 +646,9 @@
       "source_url": "https://github.com/tensorflow/tensorflow",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": -1309,
-      "star_delta_7d": 232,
-      "stars": 200443,
+      "star_delta_30d": -1391,
+      "star_delta_7d": 201,
+      "stars": 200460,
       "trend_score": 40.0,
       "use_cases": [
         "使用 Keras 训练分类、预测和推荐模型",
@@ -688,7 +688,7 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 663,
+      "open_issues": 664,
       "pushed_at": "2026-12-29T18:33:57Z",
       "reason": "轻量代码型智能体库",
       "release": {
@@ -700,9 +700,9 @@
       "source_url": "https://github.com/huggingface/smolagents",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 463,
-      "star_delta_7d": 84,
-      "stars": 31044,
+      "star_delta_30d": 467,
+      "star_delta_7d": 90,
+      "stars": 31058,
       "trend_score": 21.4,
       "use_cases": [
         "快速制作能够调用 Python 函数或外部工具的智能体",
@@ -718,7 +718,7 @@
       "configured_full_name": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "display_name": "LlamaIndex",
-      "forks": 8965,
+      "forks": 8966,
       "full_name": "run-llama/llama_index",
       "issues": [
         {
@@ -742,7 +742,7 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 1961,
+      "open_issues": 1966,
       "pushed_at": "2026-12-30T00:48:31Z",
       "reason": "面向数据与文档的大模型应用框架",
       "release": {
@@ -754,10 +754,10 @@
       "source_url": "https://github.com/run-llama/llama_index",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 362,
-      "star_delta_7d": 38,
-      "stars": 53416,
-      "trend_score": 18.6,
+      "star_delta_30d": 341,
+      "star_delta_7d": 39,
+      "stars": 53417,
+      "trend_score": 12.9,
       "use_cases": [
         "制作面向课程资料、公司文档或个人笔记的知识库问答",
         "构建 RAG 检索流程和带引用来源的助手",
@@ -772,7 +772,7 @@
       "configured_full_name": "microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "display_name": "AutoGen",
-      "forks": 9483,
+      "forks": 9485,
       "full_name": "microsoft/autogen",
       "issues": [
         {
@@ -808,9 +808,9 @@
       "source_url": "https://github.com/microsoft/autogen",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 78,
-      "star_delta_7d": -1,
-      "stars": 62041,
+      "star_delta_30d": 62,
+      "star_delta_7d": -7,
+      "stars": 62030,
       "trend_score": 10.7,
       "use_cases": [
         "组合规划者、执行者和审查者完成复杂任务",
@@ -822,7 +822,7 @@
     }
   ],
   "schema_version": 1,
-  "snapshot_days": 95,
+  "snapshot_days": 96,
   "status": "ready",
   "weekly_report": {
     "path": "reports/2026-W53.md",
