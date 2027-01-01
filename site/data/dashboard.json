@@ -6,71 +6,17 @@
     "stale": 0,
     "succeeded": 15
   },
-  "generated_at": "2026-12-31T02:51:39.377320Z",
-  "latest_date": "2026-12-31",
+  "generated_at": "2027-01-01T02:56:18.000036Z",
+  "latest_date": "2027-01-01",
   "notice": "热度反映关注与活跃变化，不代表项目质量",
   "repositories": [
-    {
-      "api_url": "https://api.github.com/repos/Comfy-Org/ComfyUI",
-      "category": "AI 应用",
-      "configured_full_name": "Comfy-Org/ComfyUI",
-      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "display_name": "ComfyUI",
-      "forks": 18629,
-      "full_name": "Comfy-Org/ComfyUI",
-      "issues": [
-        {
-          "comments": 121,
-          "number": 14618,
-          "title": "ComfyUI keeps loading models on every prompt change",
-          "url": "https://github.com/Comfy-Org/ComfyUI/issues/14618"
-        },
-        {
-          "comments": 113,
-          "number": 4271,
-          "title": "Flux.1 Dev, memory issue",
-          "url": "https://github.com/Comfy-Org/ComfyUI/issues/4271"
-        },
-        {
-          "comments": 83,
-          "number": 15255,
-          "title": "Dynamic VRAM streaming crashes all generations with HostBuffer.read_file_slice failed → CUDA OOM (regression after Aug 3 2026 update) (CORE-398)",
-          "url": "https://github.com/Comfy-Org/ComfyUI/issues/15255"
-        }
-      ],
-      "language": "Python",
-      "license_name": "GPL-3.0",
-      "open_issues": 6020,
-      "pushed_at": "2026-12-31T01:45:27Z",
-      "reason": "节点式生成式图像工作流",
-      "release": {
-        "name": "v0.50.0",
-        "published_at": "2026-12-23T23:44:35Z",
-        "tag_name": "v0.50.0",
-        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0"
-      },
-      "source_url": "https://github.com/Comfy-Org/ComfyUI",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 4743,
-      "star_delta_7d": 1112,
-      "stars": 154007,
-      "trend_score": 85.7,
-      "use_cases": [
-        "设计并保存可重复运行的文生图、图生图流程",
-        "组合 LoRA、ControlNet 和各种后处理节点进行创作",
-        "批量生成素材并把工作流接入其他应用"
-      ],
-      "what_it_is": "一个以节点图方式构建生成式图像与视频流程的界面，可细致连接模型、采样器、条件控制和后处理步骤。",
-      "why_use_it": "相比只有提示词输入框的工具，它能把复杂生成过程可视化、保存和复用，适合需要稳定结果与精细控制的创作者和开发者。"
-    },
     {
       "api_url": "https://api.github.com/repos/ggml-org/llama.cpp",
       "category": "推理引擎",
       "configured_full_name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "display_name": "llama.cpp",
-      "forks": 28173,
+      "forks": 28237,
       "full_name": "ggml-org/llama.cpp",
       "issues": [
         {
@@ -80,7 +26,7 @@
           "url": "https://github.com/ggml-org/llama.cpp/issues/10528"
         },
         {
-          "comments": 69,
+          "comments": 70,
           "number": 14909,
           "title": "Feature Request: Implement missing ops from backends",
           "url": "https://github.com/ggml-org/llama.cpp/issues/14909"
@@ -94,22 +40,22 @@
       ],
       "language": "C++",
       "license_name": "MIT",
-      "open_issues": 3578,
-      "pushed_at": "2026-12-31T02:35:25Z",
+      "open_issues": 3610,
+      "pushed_at": "2027-01-01T02:41:30Z",
       "reason": "本地与边缘设备上的轻量模型推理",
       "release": {
-        "name": "v1.2.0",
-        "published_at": "2026-12-16T10:52:54Z",
-        "tag_name": "v1.2.0",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+        "name": "v1.3.0",
+        "published_at": "2026-12-31T14:33:09Z",
+        "tag_name": "v1.3.0",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
       },
       "source_url": "https://github.com/ggml-org/llama.cpp",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 4692,
-      "star_delta_7d": 765,
-      "stars": 141350,
-      "trend_score": 80.7,
+      "star_delta_30d": 4584,
+      "star_delta_7d": 746,
+      "stars": 141457,
+      "trend_score": 86.4,
       "use_cases": [
         "在电脑上离线运行聊天模型或本地知识库",
         "把量化模型集成到桌面端、移动端或嵌入式应用",
@@ -124,7 +70,7 @@
       "configured_full_name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "display_name": "Ollama",
-      "forks": 20031,
+      "forks": 20046,
       "full_name": "ollama/ollama",
       "issues": [
         {
@@ -148,8 +94,8 @@
       ],
       "language": "Go",
       "license_name": "MIT",
-      "open_issues": 5294,
-      "pushed_at": "2026-12-31T01:43:42Z",
+      "open_issues": 5299,
+      "pushed_at": "2027-01-01T02:46:23Z",
       "reason": "本地运行开放模型的常用工具",
       "release": {
         "name": "v0.40.26",
@@ -160,10 +106,10 @@
       "source_url": "https://github.com/ollama/ollama",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 3438,
-      "star_delta_7d": 688,
-      "stars": 191991,
-      "trend_score": 77.9,
+      "star_delta_30d": 3364,
+      "star_delta_7d": 659,
+      "stars": 192071,
+      "trend_score": 82.9,
       "use_cases": [
         "在电脑上快速试用不同的开源聊天或嵌入模型",
         "为本地开发的聊天、RAG 和智能体应用提供模型后端",
@@ -173,58 +119,58 @@
       "why_use_it": "它把模型文件、运行参数和服务接口封装起来，降低本地大模型的上手门槛，适合学习、隐私敏感和无需联网的开发环境。"
     },
     {
-      "api_url": "https://api.github.com/repos/vllm-project/vllm",
-      "category": "推理引擎",
-      "configured_full_name": "vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "display_name": "vLLM",
-      "forks": 27072,
-      "full_name": "vllm-project/vllm",
+      "api_url": "https://api.github.com/repos/Comfy-Org/ComfyUI",
+      "category": "AI 应用",
+      "configured_full_name": "Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "display_name": "ComfyUI",
+      "forks": 18653,
+      "full_name": "Comfy-Org/ComfyUI",
       "issues": [
         {
-          "comments": 130,
-          "number": 50576,
-          "title": "[Feature]: SM8x (Ampere A100/A800) support for DeepSeek-V4-Flash / DeepSeek-V4-Flash-0731 DSpark",
-          "url": "https://github.com/vllm-project/vllm/issues/50576"
+          "comments": 121,
+          "number": 14618,
+          "title": "ComfyUI keeps loading models on every prompt change",
+          "url": "https://github.com/Comfy-Org/ComfyUI/issues/14618"
         },
         {
-          "comments": 120,
-          "number": 27433,
-          "title": "[Feature]: Batch Invariant Feature and Performance Optimization",
-          "url": "https://github.com/vllm-project/vllm/issues/27433"
+          "comments": 113,
+          "number": 4271,
+          "title": "Flux.1 Dev, memory issue",
+          "url": "https://github.com/Comfy-Org/ComfyUI/issues/4271"
         },
         {
-          "comments": 98,
-          "number": 4194,
-          "title": "[RFC]: Multi-modality Support on vLLM",
-          "url": "https://github.com/vllm-project/vllm/issues/4194"
+          "comments": 84,
+          "number": 15255,
+          "title": "Dynamic VRAM streaming crashes all generations with HostBuffer.read_file_slice failed → CUDA OOM (regression after Aug 3 2026 update) (CORE-398)",
+          "url": "https://github.com/Comfy-Org/ComfyUI/issues/15255"
         }
       ],
       "language": "Python",
-      "license_name": "Apache-2.0",
-      "open_issues": 14930,
-      "pushed_at": "2026-12-31T02:09:35Z",
-      "reason": "高吞吐大模型推理与服务",
+      "license_name": "GPL-3.0",
+      "open_issues": 6029,
+      "pushed_at": "2026-12-31T22:21:33Z",
+      "reason": "节点式生成式图像工作流",
       "release": {
-        "name": "v0.36.0",
-        "published_at": "2026-12-25T10:21:27Z",
-        "tag_name": "v0.36.0",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+        "name": "v0.50.0",
+        "published_at": "2026-12-23T23:44:35Z",
+        "tag_name": "v0.50.0",
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0"
       },
-      "source_url": "https://github.com/vllm-project/vllm",
+      "source_url": "https://github.com/Comfy-Org/ComfyUI",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2061,
-      "star_delta_7d": 380,
-      "stars": 99921,
-      "trend_score": 69.3,
+      "star_delta_30d": 4700,
+      "star_delta_7d": 1087,
+      "stars": 154144,
+      "trend_score": 82.1,
       "use_cases": [
-        "搭建兼容常见调用方式的大模型 API 服务",
-        "为聊天机器人、智能体和 RAG 应用提供共享推理后端",
-        "进行批量生成、并发测试和模型服务性能评估"
+        "设计并保存可重复运行的文生图、图生图流程",
+        "组合 LoRA、ControlNet 和各种后处理节点进行创作",
+        "批量生成素材并把工作流接入其他应用"
       ],
-      "what_it_is": "一个面向大语言模型的高吞吐推理和服务引擎，可把开源模型封装成供应用调用的接口。",
-      "why_use_it": "当多个用户同时调用模型时，推理速度、显存利用率和并发能力会直接影响成本与体验；vLLM 专门解决这类服务端问题。"
+      "what_it_is": "一个以节点图方式构建生成式图像与视频流程的界面，可细致连接模型、采样器、条件控制和后处理步骤。",
+      "why_use_it": "相比只有提示词输入框的工具，它能把复杂生成过程可视化、保存和复用，适合需要稳定结果与精细控制的创作者和开发者。"
     },
     {
       "api_url": "https://api.github.com/repos/open-webui/open-webui",
@@ -232,7 +178,7 @@
       "configured_full_name": "open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "display_name": "Open WebUI",
-      "forks": 23539,
+      "forks": 23547,
       "full_name": "open-webui/open-webui",
       "issues": [
         {
@@ -256,8 +202,8 @@
       ],
       "language": "Svelte",
       "license_name": "NOASSERTION",
-      "open_issues": 320,
-      "pushed_at": "2026-12-30T23:05:43Z",
+      "open_issues": 326,
+      "pushed_at": "2027-01-01T02:53:16Z",
       "reason": "可自托管的通用 AI 交互界面",
       "release": {
         "name": "v0.14.3",
@@ -268,10 +214,10 @@
       "source_url": "https://github.com/open-webui/open-webui",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2718,
-      "star_delta_7d": 559,
-      "stars": 162549,
-      "trend_score": 64.3,
+      "star_delta_30d": 2676,
+      "star_delta_7d": 528,
+      "stars": 162623,
+      "trend_score": 75.0,
       "use_cases": [
         "为本地模型搭建类似常见聊天产品的操作界面",
         "建立团队内部的多模型访问入口",
@@ -281,16 +227,70 @@
       "why_use_it": "它省去了从零开发聊天前端的工作，让个人或团队更快获得统一的模型入口，并能把界面和数据放在自己控制的环境中。"
     },
     {
+      "api_url": "https://api.github.com/repos/vllm-project/vllm",
+      "category": "推理引擎",
+      "configured_full_name": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "display_name": "vLLM",
+      "forks": 27108,
+      "full_name": "vllm-project/vllm",
+      "issues": [
+        {
+          "comments": 130,
+          "number": 50576,
+          "title": "[Feature]: SM8x (Ampere A100/A800) support for DeepSeek-V4-Flash / DeepSeek-V4-Flash-0731 DSpark",
+          "url": "https://github.com/vllm-project/vllm/issues/50576"
+        },
+        {
+          "comments": 121,
+          "number": 27433,
+          "title": "[Feature]: Batch Invariant Feature and Performance Optimization",
+          "url": "https://github.com/vllm-project/vllm/issues/27433"
+        },
+        {
+          "comments": 98,
+          "number": 4194,
+          "title": "[RFC]: Multi-modality Support on vLLM",
+          "url": "https://github.com/vllm-project/vllm/issues/4194"
+        }
+      ],
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "open_issues": 15067,
+      "pushed_at": "2026-12-31T20:41:28Z",
+      "reason": "高吞吐大模型推理与服务",
+      "release": {
+        "name": "v0.36.0",
+        "published_at": "2026-12-25T10:21:27Z",
+        "tag_name": "v0.36.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+      },
+      "source_url": "https://github.com/vllm-project/vllm",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 2022,
+      "star_delta_7d": 370,
+      "stars": 99974,
+      "trend_score": 62.9,
+      "use_cases": [
+        "搭建兼容常见调用方式的大模型 API 服务",
+        "为聊天机器人、智能体和 RAG 应用提供共享推理后端",
+        "进行批量生成、并发测试和模型服务性能评估"
+      ],
+      "what_it_is": "一个面向大语言模型的高吞吐推理和服务引擎，可把开源模型封装成供应用调用的接口。",
+      "why_use_it": "当多个用户同时调用模型时，推理速度、显存利用率和并发能力会直接影响成本与体验；vLLM 专门解决这类服务端问题。"
+    },
+    {
       "api_url": "https://api.github.com/repos/pytorch/pytorch",
       "category": "模型框架",
       "configured_full_name": "pytorch/pytorch",
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "display_name": "PyTorch",
-      "forks": 30432,
+      "forks": 30444,
       "full_name": "pytorch/pytorch",
       "issues": [
         {
-          "comments": 1797,
+          "comments": 1799,
           "number": 77764,
           "title": "General MPS op coverage tracking issue",
           "url": "https://github.com/pytorch/pytorch/issues/77764"
@@ -302,7 +302,7 @@
           "url": "https://github.com/pytorch/pytorch/issues/93531"
         },
         {
-          "comments": 285,
+          "comments": 287,
           "number": 191009,
           "title": "DISABLED test_index_propagation_to_dtype_inf_cpu_halide (__main__.HalideCpuTests)",
           "url": "https://github.com/pytorch/pytorch/issues/191009"
@@ -310,8 +310,8 @@
       ],
       "language": "Python",
       "license_name": "NOASSERTION",
-      "open_issues": 19992,
-      "pushed_at": "2026-12-31T02:39:12Z",
+      "open_issues": 20013,
+      "pushed_at": "2027-01-01T02:51:22Z",
       "reason": "广泛使用的深度学习框架",
       "release": {
         "name": "PyTorch 2.16.0 Release",
@@ -322,10 +322,10 @@
       "source_url": "https://github.com/pytorch/pytorch",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 833,
-      "star_delta_7d": 256,
-      "stars": 106588,
-      "trend_score": 55.0,
+      "star_delta_30d": 767,
+      "star_delta_7d": 237,
+      "stars": 106603,
+      "trend_score": 55.7,
       "use_cases": [
         "从头训练神经网络或微调已有模型",
         "实现论文中的新模型、损失函数和训练方法",
@@ -340,11 +340,11 @@
       "configured_full_name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "display_name": "Dify",
-      "forks": 26069,
+      "forks": 26079,
       "full_name": "langgenius/dify",
       "issues": [
         {
-          "comments": 97,
+          "comments": 98,
           "number": 45584,
           "title": "[Chore/Refactor] use sqlalchemy engine",
           "url": "https://github.com/langgenius/dify/issues/45584"
@@ -364,8 +364,8 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 1821,
-      "pushed_at": "2026-12-30T15:26:10Z",
+      "open_issues": 1843,
+      "pushed_at": "2026-12-31T09:52:14Z",
       "reason": "可视化智能体工作流与 RAG 平台",
       "release": {
         "name": "v1.21.1",
@@ -376,10 +376,10 @@
       "source_url": "https://github.com/langgenius/dify",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1883,
-      "star_delta_7d": 332,
-      "stars": 164009,
-      "trend_score": 52.9,
+      "star_delta_30d": 1835,
+      "star_delta_7d": 334,
+      "stars": 164052,
+      "trend_score": 52.1,
       "use_cases": [
         "制作客服、知识库问答和内部业务助手",
         "用可视化节点编排带判断与工具调用的 AI 工作流",
@@ -398,7 +398,7 @@
       "full_name": "huggingface/transformers",
       "issues": [
         {
-          "comments": 94,
+          "comments": 96,
           "number": 51306,
           "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
           "url": "https://github.com/huggingface/transformers/issues/51306"
@@ -418,8 +418,8 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 1252,
-      "pushed_at": "2026-12-31T00:15:20Z",
+      "open_issues": 1240,
+      "pushed_at": "2026-12-31T23:50:19Z",
       "reason": "主流多模态模型定义与推理生态",
       "release": {
         "name": "Patch release v5.27.1",
@@ -430,10 +430,10 @@
       "source_url": "https://github.com/huggingface/transformers",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1143,
-      "star_delta_7d": 291,
-      "stars": 170540,
-      "trend_score": 46.4,
+      "star_delta_30d": 1101,
+      "star_delta_7d": 271,
+      "stars": 170567,
+      "trend_score": 47.9,
       "use_cases": [
         "加载开源大模型制作聊天、分类、翻译或信息抽取应用",
         "用自己的数据微调文本、视觉或多模态模型",
@@ -448,7 +448,7 @@
       "configured_full_name": "browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents.",
       "display_name": "browser-use",
-      "forks": 14043,
+      "forks": 14049,
       "full_name": "browser-use/browser-use",
       "issues": [
         {
@@ -472,7 +472,7 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 545,
+      "open_issues": 546,
       "pushed_at": "2026-12-28T19:28:53Z",
       "reason": "浏览器自动化智能体工具",
       "release": {
@@ -484,9 +484,9 @@
       "source_url": "https://github.com/browser-use/browser-use",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 2360,
-      "star_delta_7d": 436,
-      "stars": 124727,
+      "star_delta_30d": 2315,
+      "star_delta_7d": 419,
+      "stars": 124781,
       "trend_score": 46.4,
       "use_cases": [
         "自动查找并整理分散在网页中的公开信息",
@@ -497,66 +497,12 @@
       "why_use_it": "很多网站没有可用 API，只能通过界面操作；它为 AI 应用提供浏览器这一执行入口，适合自动化重复但仍需判断的网页流程。"
     },
     {
-      "api_url": "https://api.github.com/repos/lobehub/lobehub",
-      "category": "AI 应用",
-      "configured_full_name": "lobehub/lobehub",
-      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-      "display_name": "LobeHub",
-      "forks": 16517,
-      "full_name": "lobehub/lobehub",
-      "issues": [
-        {
-          "comments": 21,
-          "number": 17439,
-          "title": "一些建议",
-          "url": "https://github.com/lobehub/lobehub/issues/17439"
-        },
-        {
-          "comments": 16,
-          "number": 16533,
-          "title": "Desktop 2.2.9: STDIO MCP tools/list succeeds, but connector.syncTools fails and no tool permissions are registered",
-          "url": "https://github.com/lobehub/lobehub/issues/16533"
-        },
-        {
-          "comments": 12,
-          "number": 17594,
-          "title": "v2.2.11 外部智能体 上游繁忙（ProviderBizError），正在重试 6/6...",
-          "url": "https://github.com/lobehub/lobehub/issues/17594"
-        }
-      ],
-      "language": "TypeScript",
-      "license_name": "NOASSERTION",
-      "open_issues": 1370,
-      "pushed_at": "2026-12-31T02:51:05Z",
-      "reason": "智能体组织、运行与交互平台",
-      "release": {
-        "name": "🚀 Release v2.3.12",
-        "published_at": "2026-12-26T04:31:02Z",
-        "tag_name": "v2.3.12",
-        "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.12"
-      },
-      "source_url": "https://github.com/lobehub/lobehub",
-      "stale": false,
-      "stale_reason": null,
-      "star_delta_30d": 750,
-      "star_delta_7d": 119,
-      "stars": 87023,
-      "trend_score": 43.6,
-      "use_cases": [
-        "创建分别负责写作、学习、编程等任务的个人助手",
-        "统一使用和比较不同模型服务",
-        "搭建带知识库与扩展工具的团队 AI 工作空间"
-      ],
-      "what_it_is": "一个面向多模型和智能体使用的开源工作空间，提供对话、知识管理、工具扩展和智能体组织界面。",
-      "why_use_it": "它更接近可直接使用的 AI 工作台，而不是底层开发框架，适合希望集中管理模型、助手和日常任务的个人或团队。"
-    },
-    {
       "api_url": "https://api.github.com/repos/langchain-ai/langchain",
       "category": "智能体框架",
       "configured_full_name": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "display_name": "LangChain",
-      "forks": 25421,
+      "forks": 25428,
       "full_name": "langchain-ai/langchain",
       "issues": [
         {
@@ -580,8 +526,8 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 900,
-      "pushed_at": "2026-12-30T08:09:49Z",
+      "open_issues": 904,
+      "pushed_at": "2026-12-31T08:10:10Z",
       "reason": "智能体与大模型应用编排平台",
       "release": {
         "name": "langchain-core==1.9.8",
@@ -592,10 +538,10 @@
       "source_url": "https://github.com/langchain-ai/langchain",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 1215,
-      "star_delta_7d": 219,
-      "stars": 151377,
-      "trend_score": 42.9,
+      "star_delta_30d": 1185,
+      "star_delta_7d": 221,
+      "stars": 151412,
+      "trend_score": 39.3,
       "use_cases": [
         "构建能够调用搜索、数据库或业务接口的智能体",
         "编排问答、提取、审核等多步骤大模型工作流",
@@ -605,12 +551,66 @@
       "why_use_it": "它提供大量模型与外部工具的连接器，适合快速验证包含多个步骤的 AI 应用，并减少为每个供应商重复编写集成代码。"
     },
     {
+      "api_url": "https://api.github.com/repos/lobehub/lobehub",
+      "category": "AI 应用",
+      "configured_full_name": "lobehub/lobehub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "display_name": "LobeHub",
+      "forks": 16518,
+      "full_name": "lobehub/lobehub",
+      "issues": [
+        {
+          "comments": 21,
+          "number": 17439,
+          "title": "一些建议",
+          "url": "https://github.com/lobehub/lobehub/issues/17439"
+        },
+        {
+          "comments": 16,
+          "number": 16533,
+          "title": "Desktop 2.2.9: STDIO MCP tools/list succeeds, but connector.syncTools fails and no tool permissions are registered",
+          "url": "https://github.com/lobehub/lobehub/issues/16533"
+        },
+        {
+          "comments": 12,
+          "number": 17594,
+          "title": "v2.2.11 外部智能体 上游繁忙（ProviderBizError），正在重试 6/6...",
+          "url": "https://github.com/lobehub/lobehub/issues/17594"
+        }
+      ],
+      "language": "TypeScript",
+      "license_name": "NOASSERTION",
+      "open_issues": 1324,
+      "pushed_at": "2027-01-01T02:43:41Z",
+      "reason": "智能体组织、运行与交互平台",
+      "release": {
+        "name": "🚀 Release v2.3.12",
+        "published_at": "2026-12-26T04:31:02Z",
+        "tag_name": "v2.3.12",
+        "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.12"
+      },
+      "source_url": "https://github.com/lobehub/lobehub",
+      "stale": false,
+      "stale_reason": null,
+      "star_delta_30d": 718,
+      "star_delta_7d": 114,
+      "stars": 87037,
+      "trend_score": 38.6,
+      "use_cases": [
+        "创建分别负责写作、学习、编程等任务的个人助手",
+        "统一使用和比较不同模型服务",
+        "搭建带知识库与扩展工具的团队 AI 工作空间"
+      ],
+      "what_it_is": "一个面向多模型和智能体使用的开源工作空间，提供对话、知识管理、工具扩展和智能体组织界面。",
+      "why_use_it": "它更接近可直接使用的 AI 工作台，而不是底层开发框架，适合希望集中管理模型、助手和日常任务的个人或团队。"
+    },
+    {
       "api_url": "https://api.github.com/repos/tensorflow/tensorflow",
       "category": "模型框架",
       "configured_full_name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "display_name": "TensorFlow",
-      "forks": 76844,
+      "forks": 76846,
       "full_name": "tensorflow/tensorflow",
       "issues": [
         {
@@ -634,8 +634,8 @@
       ],
       "language": "C++",
       "license_name": "Apache-2.0",
-      "open_issues": 3704,
-      "pushed_at": "2026-12-31T02:47:24Z",
+      "open_issues": 3711,
+      "pushed_at": "2027-01-01T01:42:14Z",
       "reason": "成熟的机器学习与部署框架",
       "release": {
         "name": "TensorFlow 2.22.1",
@@ -646,10 +646,10 @@
       "source_url": "https://github.com/tensorflow/tensorflow",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": -1391,
-      "star_delta_7d": 201,
-      "stars": 200460,
-      "trend_score": 40.0,
+      "star_delta_30d": -1392,
+      "star_delta_7d": 224,
+      "stars": 200512,
+      "trend_score": 36.4,
       "use_cases": [
         "使用 Keras 训练分类、预测和推荐模型",
         "将模型部署到移动端、边缘设备或生产服务",
@@ -664,7 +664,7 @@
       "configured_full_name": "huggingface/smolagents",
       "description": "🤗 smolagents: a barebones library for agents that think in code.",
       "display_name": "smolagents",
-      "forks": 3412,
+      "forks": 3409,
       "full_name": "huggingface/smolagents",
       "issues": [
         {
@@ -688,7 +688,7 @@
       ],
       "language": "Python",
       "license_name": "Apache-2.0",
-      "open_issues": 664,
+      "open_issues": 667,
       "pushed_at": "2026-12-29T18:33:57Z",
       "reason": "轻量代码型智能体库",
       "release": {
@@ -700,10 +700,10 @@
       "source_url": "https://github.com/huggingface/smolagents",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 467,
-      "star_delta_7d": 90,
-      "stars": 31058,
-      "trend_score": 21.4,
+      "star_delta_30d": 461,
+      "star_delta_7d": 86,
+      "stars": 31071,
+      "trend_score": 20.7,
       "use_cases": [
         "快速制作能够调用 Python 函数或外部工具的智能体",
         "试验代码智能体、工具调用和不同模型后端",
@@ -718,7 +718,7 @@
       "configured_full_name": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "display_name": "LlamaIndex",
-      "forks": 8966,
+      "forks": 8971,
       "full_name": "run-llama/llama_index",
       "issues": [
         {
@@ -742,7 +742,7 @@
       ],
       "language": "Python",
       "license_name": "MIT",
-      "open_issues": 1966,
+      "open_issues": 1971,
       "pushed_at": "2026-12-30T00:48:31Z",
       "reason": "面向数据与文档的大模型应用框架",
       "release": {
@@ -754,9 +754,9 @@
       "source_url": "https://github.com/run-llama/llama_index",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 341,
-      "star_delta_7d": 39,
-      "stars": 53417,
+      "star_delta_30d": 333,
+      "star_delta_7d": 38,
+      "stars": 53424,
       "trend_score": 12.9,
       "use_cases": [
         "制作面向课程资料、公司文档或个人笔记的知识库问答",
@@ -772,7 +772,7 @@
       "configured_full_name": "microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "display_name": "AutoGen",
-      "forks": 9485,
+      "forks": 9488,
       "full_name": "microsoft/autogen",
       "issues": [
         {
@@ -796,7 +796,7 @@
       ],
       "language": "Python",
       "license_name": "CC-BY-4.0",
-      "open_issues": 1168,
+      "open_issues": 1167,
       "pushed_at": "2026-11-12T10:19:36Z",
       "reason": "多智能体应用编程框架",
       "release": {
@@ -808,9 +808,9 @@
       "source_url": "https://github.com/microsoft/autogen",
       "stale": false,
       "stale_reason": null,
-      "star_delta_30d": 62,
-      "star_delta_7d": -7,
-      "stars": 62030,
+      "star_delta_30d": 67,
+      "star_delta_7d": -6,
+      "stars": 62031,
       "trend_score": 10.7,
       "use_cases": [
         "组合规划者、执行者和审查者完成复杂任务",
@@ -822,7 +822,7 @@
     }
   ],
   "schema_version": 1,
-  "snapshot_days": 96,
+  "snapshot_days": 97,
   "status": "ready",
   "weekly_report": {
     "path": "reports/2026-W53.md",
